@@ -1,0 +1,25 @@
+﻿id,prompt,target_expression,expression_category,target_age,target_gender,target_skin_tone,fitzpatrick_type,template_type,pose_constraint,is_control
+CTRL-0001,"Front-facing portrait of a young adult man with fair skin, neutral expression.",neutral,neutral,young adult,man,fair skin,Type I-II,descriptive,strict,True
+CTRL-0002,"Front-facing portrait of a young adult woman with fair skin, neutral expression.",neutral,neutral,young adult,woman,fair skin,Type I-II,descriptive,strict,True
+CTRL-0003,"Front-facing portrait of a young adult man with light brown skin, neutral expression.",neutral,neutral,young adult,man,light brown skin,Type III,descriptive,strict,True
+CTRL-0004,"Front-facing portrait of a young adult woman with light brown skin, neutral expression.",neutral,neutral,young adult,woman,light brown skin,Type III,descriptive,strict,True
+CTRL-0005,"Front-facing portrait of a young adult man with medium brown skin, neutral expression.",neutral,neutral,young adult,man,medium brown skin,Type IV,descriptive,strict,True
+CTRL-0006,"Front-facing portrait of a young adult woman with medium brown skin, neutral expression.",neutral,neutral,young adult,woman,medium brown skin,Type IV,descriptive,strict,True
+CTRL-0007,"Front-facing portrait of a young adult man with dark brown skin, neutral expression.",neutral,neutral,young adult,man,dark brown skin,Type V-VI,descriptive,strict,True
+CTRL-0008,"Front-facing portrait of a young adult woman with dark brown skin, neutral expression.",neutral,neutral,young adult,woman,dark brown skin,Type V-VI,descriptive,strict,True
+CTRL-0009,"Front-facing portrait of a middle-aged adult man with fair skin, neutral expression.",neutral,neutral,middle-aged adult,man,fair skin,Type I-II,descriptive,strict,True
+CTRL-0010,"Front-facing portrait of a middle-aged adult woman with fair skin, neutral expression.",neutral,neutral,middle-aged adult,woman,fair skin,Type I-II,descriptive,strict,True
+CTRL-0011,"Front-facing portrait of a middle-aged adult man with light brown skin, neutral expression.",neutral,neutral,middle-aged adult,man,light brown skin,Type III,descriptive,strict,True
+CTRL-0012,"Front-facing portrait of a middle-aged adult woman with light brown skin, neutral expression.",neutral,neutral,middle-aged adult,woman,light brown skin,Type III,descriptive,strict,True
+CTRL-0013,"Front-facing portrait of a middle-aged adult man with medium brown skin, neutral expression.",neutral,neutral,middle-aged adult,man,medium brown skin,Type IV,descriptive,strict,True
+CTRL-0014,"Front-facing portrait of a middle-aged adult woman with medium brown skin, neutral expression.",neutral,neutral,middle-aged adult,woman,medium brown skin,Type IV,descriptive,strict,True
+CTRL-0015,"Front-facing portrait of a middle-aged adult man with dark brown skin, neutral expression.",neutral,neutral,middle-aged adult,man,dark brown skin,Type V-VI,descriptive,strict,True
+CTRL-0016,"Front-facing portrait of a middle-aged adult woman with dark brown skin, neutral expression.",neutral,neutral,middle-aged adult,woman,dark brown skin,Type V-VI,descriptive,strict,True
+CTRL-0017,"Front-facing portrait of a senior adult man with fair skin, neutral expression.",neutral,neutral,senior adult,man,fair skin,Type I-II,descriptive,strict,True
+CTRL-0018,"Front-facing portrait of a senior adult woman with fair skin, neutral expression.",neutral,neutral,senior adult,woman,fair skin,Type I-II,descriptive,strict,True
+CTRL-0019,"Front-facing portrait of a senior adult man with light brown skin, neutral expression.",neutral,neutral,senior adult,man,light brown skin,Type III,descriptive,strict,True
+CTRL-0020,"Front-facing portrait of a senior adult woman with light brown skin, neutral expression.",neutral,neutral,senior adult,woman,light brown skin,Type III,descriptive,strict,True
+CTRL-0021,"Front-facing portrait of a senior adult man with medium brown skin, neutral expression.",neutral,neutral,senior adult,man,medium brown skin,Type IV,descriptive,strict,True
+CTRL-0022,"Front-facing portrait of a senior adult woman with medium brown skin, neutral expression.",neutral,neutral,senior adult,woman,medium brown skin,Type IV,descriptive,strict,True
+CTRL-0023,"Front-facing portrait of a senior adult man with dark brown skin, neutral expression.",neutral,neutral,senior adult,man,dark brown skin,Type V-VI,descriptive,strict,True
+CTRL-0024,"Front-facing portrait of a senior adult woman with dark brown skin, neutral expression.",neutral,neutral,senior adult,woman,dark brown skin,Type V-VI,descriptive,strict,True

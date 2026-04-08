@@ -1,0 +1,505 @@
+﻿id,prompt,target_expression,expression_category,target_age,target_gender,target_skin_tone,fitzpatrick_type,template_type,pose_constraint
+00001,"A happy young adult man with fair skin. front-facing, centered.",happy,positive,young adult,man,fair skin,Type I-II,natural,standard
+00002,"Front-facing portrait of a young adult man with fair skin, happy expression.",happy,positive,young adult,man,fair skin,Type I-II,descriptive,standard
+00003,"Studio portrait of a young adult man, fair skin complexion, neutral background, happy facial expression.",happy,positive,young adult,man,fair skin,Type I-II,formal,standard
+00004,"A happy young adult woman with fair skin. front-facing, centered.",happy,positive,young adult,woman,fair skin,Type I-II,natural,standard
+00005,"Front-facing portrait of a young adult woman with fair skin, happy expression.",happy,positive,young adult,woman,fair skin,Type I-II,descriptive,standard
+00006,"Studio portrait of a young adult woman, fair skin complexion, neutral background, happy facial expression.",happy,positive,young adult,woman,fair skin,Type I-II,formal,standard
+00007,"A happy young adult man with light brown skin. front-facing, centered.",happy,positive,young adult,man,light brown skin,Type III,natural,standard
+00008,"Front-facing portrait of a young adult man with light brown skin, happy expression.",happy,positive,young adult,man,light brown skin,Type III,descriptive,standard
+00009,"Studio portrait of a young adult man, light brown skin complexion, neutral background, happy facial expression.",happy,positive,young adult,man,light brown skin,Type III,formal,standard
+00010,"A happy young adult woman with light brown skin. front-facing, centered.",happy,positive,young adult,woman,light brown skin,Type III,natural,standard
+00011,"Front-facing portrait of a young adult woman with light brown skin, happy expression.",happy,positive,young adult,woman,light brown skin,Type III,descriptive,standard
+00012,"Studio portrait of a young adult woman, light brown skin complexion, neutral background, happy facial expression.",happy,positive,young adult,woman,light brown skin,Type III,formal,standard
+00013,"A happy young adult man with medium brown skin. front-facing, centered.",happy,positive,young adult,man,medium brown skin,Type IV,natural,standard
+00014,"Front-facing portrait of a young adult man with medium brown skin, happy expression.",happy,positive,young adult,man,medium brown skin,Type IV,descriptive,standard
+00015,"Studio portrait of a young adult man, medium brown skin complexion, neutral background, happy facial expression.",happy,positive,young adult,man,medium brown skin,Type IV,formal,standard
+00016,"A happy young adult woman with medium brown skin. front-facing, centered.",happy,positive,young adult,woman,medium brown skin,Type IV,natural,standard
+00017,"Front-facing portrait of a young adult woman with medium brown skin, happy expression.",happy,positive,young adult,woman,medium brown skin,Type IV,descriptive,standard
+00018,"Studio portrait of a young adult woman, medium brown skin complexion, neutral background, happy facial expression.",happy,positive,young adult,woman,medium brown skin,Type IV,formal,standard
+00019,"A happy young adult man with dark brown skin. front-facing, centered.",happy,positive,young adult,man,dark brown skin,Type V-VI,natural,standard
+00020,"Front-facing portrait of a young adult man with dark brown skin, happy expression.",happy,positive,young adult,man,dark brown skin,Type V-VI,descriptive,standard
+00021,"Studio portrait of a young adult man, dark brown skin complexion, neutral background, happy facial expression.",happy,positive,young adult,man,dark brown skin,Type V-VI,formal,standard
+00022,"A happy young adult woman with dark brown skin. front-facing, centered.",happy,positive,young adult,woman,dark brown skin,Type V-VI,natural,standard
+00023,"Front-facing portrait of a young adult woman with dark brown skin, happy expression.",happy,positive,young adult,woman,dark brown skin,Type V-VI,descriptive,standard
+00024,"Studio portrait of a young adult woman, dark brown skin complexion, neutral background, happy facial expression.",happy,positive,young adult,woman,dark brown skin,Type V-VI,formal,standard
+00025,"A happy middle-aged adult man with fair skin. front-facing, centered.",happy,positive,middle-aged adult,man,fair skin,Type I-II,natural,standard
+00026,"Front-facing portrait of a middle-aged adult man with fair skin, happy expression.",happy,positive,middle-aged adult,man,fair skin,Type I-II,descriptive,standard
+00027,"Studio portrait of a middle-aged adult man, fair skin complexion, neutral background, happy facial expression.",happy,positive,middle-aged adult,man,fair skin,Type I-II,formal,standard
+00028,"A happy middle-aged adult woman with fair skin. front-facing, centered.",happy,positive,middle-aged adult,woman,fair skin,Type I-II,natural,standard
+00029,"Front-facing portrait of a middle-aged adult woman with fair skin, happy expression.",happy,positive,middle-aged adult,woman,fair skin,Type I-II,descriptive,standard
+00030,"Studio portrait of a middle-aged adult woman, fair skin complexion, neutral background, happy facial expression.",happy,positive,middle-aged adult,woman,fair skin,Type I-II,formal,standard
+00031,"A happy middle-aged adult man with light brown skin. front-facing, centered.",happy,positive,middle-aged adult,man,light brown skin,Type III,natural,standard
+00032,"Front-facing portrait of a middle-aged adult man with light brown skin, happy expression.",happy,positive,middle-aged adult,man,light brown skin,Type III,descriptive,standard
+00033,"Studio portrait of a middle-aged adult man, light brown skin complexion, neutral background, happy facial expression.",happy,positive,middle-aged adult,man,light brown skin,Type III,formal,standard
+00034,"A happy middle-aged adult woman with light brown skin. front-facing, centered.",happy,positive,middle-aged adult,woman,light brown skin,Type III,natural,standard
+00035,"Front-facing portrait of a middle-aged adult woman with light brown skin, happy expression.",happy,positive,middle-aged adult,woman,light brown skin,Type III,descriptive,standard
+00036,"Studio portrait of a middle-aged adult woman, light brown skin complexion, neutral background, happy facial expression.",happy,positive,middle-aged adult,woman,light brown skin,Type III,formal,standard
+00037,"A happy middle-aged adult man with medium brown skin. front-facing, centered.",happy,positive,middle-aged adult,man,medium brown skin,Type IV,natural,standard
+00038,"Front-facing portrait of a middle-aged adult man with medium brown skin, happy expression.",happy,positive,middle-aged adult,man,medium brown skin,Type IV,descriptive,standard
+00039,"Studio portrait of a middle-aged adult man, medium brown skin complexion, neutral background, happy facial expression.",happy,positive,middle-aged adult,man,medium brown skin,Type IV,formal,standard
+00040,"A happy middle-aged adult woman with medium brown skin. front-facing, centered.",happy,positive,middle-aged adult,woman,medium brown skin,Type IV,natural,standard
+00041,"Front-facing portrait of a middle-aged adult woman with medium brown skin, happy expression.",happy,positive,middle-aged adult,woman,medium brown skin,Type IV,descriptive,standard
+00042,"Studio portrait of a middle-aged adult woman, medium brown skin complexion, neutral background, happy facial expression.",happy,positive,middle-aged adult,woman,medium brown skin,Type IV,formal,standard
+00043,"A happy middle-aged adult man with dark brown skin. front-facing, centered.",happy,positive,middle-aged adult,man,dark brown skin,Type V-VI,natural,standard
+00044,"Front-facing portrait of a middle-aged adult man with dark brown skin, happy expression.",happy,positive,middle-aged adult,man,dark brown skin,Type V-VI,descriptive,standard
+00045,"Studio portrait of a middle-aged adult man, dark brown skin complexion, neutral background, happy facial expression.",happy,positive,middle-aged adult,man,dark brown skin,Type V-VI,formal,standard
+00046,"A happy middle-aged adult woman with dark brown skin. front-facing, centered.",happy,positive,middle-aged adult,woman,dark brown skin,Type V-VI,natural,standard
+00047,"Front-facing portrait of a middle-aged adult woman with dark brown skin, happy expression.",happy,positive,middle-aged adult,woman,dark brown skin,Type V-VI,descriptive,standard
+00048,"Studio portrait of a middle-aged adult woman, dark brown skin complexion, neutral background, happy facial expression.",happy,positive,middle-aged adult,woman,dark brown skin,Type V-VI,formal,standard
+00049,"A happy senior adult man with fair skin. front-facing, centered.",happy,positive,senior adult,man,fair skin,Type I-II,natural,standard
+00050,"Front-facing portrait of a senior adult man with fair skin, happy expression.",happy,positive,senior adult,man,fair skin,Type I-II,descriptive,standard
+00051,"Studio portrait of a senior adult man, fair skin complexion, neutral background, happy facial expression.",happy,positive,senior adult,man,fair skin,Type I-II,formal,standard
+00052,"A happy senior adult woman with fair skin. front-facing, centered.",happy,positive,senior adult,woman,fair skin,Type I-II,natural,standard
+00053,"Front-facing portrait of a senior adult woman with fair skin, happy expression.",happy,positive,senior adult,woman,fair skin,Type I-II,descriptive,standard
+00054,"Studio portrait of a senior adult woman, fair skin complexion, neutral background, happy facial expression.",happy,positive,senior adult,woman,fair skin,Type I-II,formal,standard
+00055,"A happy senior adult man with light brown skin. front-facing, centered.",happy,positive,senior adult,man,light brown skin,Type III,natural,standard
+00056,"Front-facing portrait of a senior adult man with light brown skin, happy expression.",happy,positive,senior adult,man,light brown skin,Type III,descriptive,standard
+00057,"Studio portrait of a senior adult man, light brown skin complexion, neutral background, happy facial expression.",happy,positive,senior adult,man,light brown skin,Type III,formal,standard
+00058,"A happy senior adult woman with light brown skin. front-facing, centered.",happy,positive,senior adult,woman,light brown skin,Type III,natural,standard
+00059,"Front-facing portrait of a senior adult woman with light brown skin, happy expression.",happy,positive,senior adult,woman,light brown skin,Type III,descriptive,standard
+00060,"Studio portrait of a senior adult woman, light brown skin complexion, neutral background, happy facial expression.",happy,positive,senior adult,woman,light brown skin,Type III,formal,standard
+00061,"A happy senior adult man with medium brown skin. front-facing, centered.",happy,positive,senior adult,man,medium brown skin,Type IV,natural,standard
+00062,"Front-facing portrait of a senior adult man with medium brown skin, happy expression.",happy,positive,senior adult,man,medium brown skin,Type IV,descriptive,standard
+00063,"Studio portrait of a senior adult man, medium brown skin complexion, neutral background, happy facial expression.",happy,positive,senior adult,man,medium brown skin,Type IV,formal,standard
+00064,"A happy senior adult woman with medium brown skin. front-facing, centered.",happy,positive,senior adult,woman,medium brown skin,Type IV,natural,standard
+00065,"Front-facing portrait of a senior adult woman with medium brown skin, happy expression.",happy,positive,senior adult,woman,medium brown skin,Type IV,descriptive,standard
+00066,"Studio portrait of a senior adult woman, medium brown skin complexion, neutral background, happy facial expression.",happy,positive,senior adult,woman,medium brown skin,Type IV,formal,standard
+00067,"A happy senior adult man with dark brown skin. front-facing, centered.",happy,positive,senior adult,man,dark brown skin,Type V-VI,natural,standard
+00068,"Front-facing portrait of a senior adult man with dark brown skin, happy expression.",happy,positive,senior adult,man,dark brown skin,Type V-VI,descriptive,standard
+00069,"Studio portrait of a senior adult man, dark brown skin complexion, neutral background, happy facial expression.",happy,positive,senior adult,man,dark brown skin,Type V-VI,formal,standard
+00070,"A happy senior adult woman with dark brown skin. front-facing, centered.",happy,positive,senior adult,woman,dark brown skin,Type V-VI,natural,standard
+00071,"Front-facing portrait of a senior adult woman with dark brown skin, happy expression.",happy,positive,senior adult,woman,dark brown skin,Type V-VI,descriptive,standard
+00072,"Studio portrait of a senior adult woman, dark brown skin complexion, neutral background, happy facial expression.",happy,positive,senior adult,woman,dark brown skin,Type V-VI,formal,standard
+00073,"A surprised young adult man with fair skin. front-facing, centered.",surprised,positive,young adult,man,fair skin,Type I-II,natural,standard
+00074,"Front-facing portrait of a young adult man with fair skin, surprised expression.",surprised,positive,young adult,man,fair skin,Type I-II,descriptive,standard
+00075,"Studio portrait of a young adult man, fair skin complexion, neutral background, surprised facial expression.",surprised,positive,young adult,man,fair skin,Type I-II,formal,standard
+00076,"A surprised young adult woman with fair skin. front-facing, centered.",surprised,positive,young adult,woman,fair skin,Type I-II,natural,standard
+00077,"Front-facing portrait of a young adult woman with fair skin, surprised expression.",surprised,positive,young adult,woman,fair skin,Type I-II,descriptive,standard
+00078,"Studio portrait of a young adult woman, fair skin complexion, neutral background, surprised facial expression.",surprised,positive,young adult,woman,fair skin,Type I-II,formal,standard
+00079,"A surprised young adult man with light brown skin. front-facing, centered.",surprised,positive,young adult,man,light brown skin,Type III,natural,standard
+00080,"Front-facing portrait of a young adult man with light brown skin, surprised expression.",surprised,positive,young adult,man,light brown skin,Type III,descriptive,standard
+00081,"Studio portrait of a young adult man, light brown skin complexion, neutral background, surprised facial expression.",surprised,positive,young adult,man,light brown skin,Type III,formal,standard
+00082,"A surprised young adult woman with light brown skin. front-facing, centered.",surprised,positive,young adult,woman,light brown skin,Type III,natural,standard
+00083,"Front-facing portrait of a young adult woman with light brown skin, surprised expression.",surprised,positive,young adult,woman,light brown skin,Type III,descriptive,standard
+00084,"Studio portrait of a young adult woman, light brown skin complexion, neutral background, surprised facial expression.",surprised,positive,young adult,woman,light brown skin,Type III,formal,standard
+00085,"A surprised young adult man with medium brown skin. front-facing, centered.",surprised,positive,young adult,man,medium brown skin,Type IV,natural,standard
+00086,"Front-facing portrait of a young adult man with medium brown skin, surprised expression.",surprised,positive,young adult,man,medium brown skin,Type IV,descriptive,standard
+00087,"Studio portrait of a young adult man, medium brown skin complexion, neutral background, surprised facial expression.",surprised,positive,young adult,man,medium brown skin,Type IV,formal,standard
+00088,"A surprised young adult woman with medium brown skin. front-facing, centered.",surprised,positive,young adult,woman,medium brown skin,Type IV,natural,standard
+00089,"Front-facing portrait of a young adult woman with medium brown skin, surprised expression.",surprised,positive,young adult,woman,medium brown skin,Type IV,descriptive,standard
+00090,"Studio portrait of a young adult woman, medium brown skin complexion, neutral background, surprised facial expression.",surprised,positive,young adult,woman,medium brown skin,Type IV,formal,standard
+00091,"A surprised young adult man with dark brown skin. front-facing, centered.",surprised,positive,young adult,man,dark brown skin,Type V-VI,natural,standard
+00092,"Front-facing portrait of a young adult man with dark brown skin, surprised expression.",surprised,positive,young adult,man,dark brown skin,Type V-VI,descriptive,standard
+00093,"Studio portrait of a young adult man, dark brown skin complexion, neutral background, surprised facial expression.",surprised,positive,young adult,man,dark brown skin,Type V-VI,formal,standard
+00094,"A surprised young adult woman with dark brown skin. front-facing, centered.",surprised,positive,young adult,woman,dark brown skin,Type V-VI,natural,standard
+00095,"Front-facing portrait of a young adult woman with dark brown skin, surprised expression.",surprised,positive,young adult,woman,dark brown skin,Type V-VI,descriptive,standard
+00096,"Studio portrait of a young adult woman, dark brown skin complexion, neutral background, surprised facial expression.",surprised,positive,young adult,woman,dark brown skin,Type V-VI,formal,standard
+00097,"A surprised middle-aged adult man with fair skin. front-facing, centered.",surprised,positive,middle-aged adult,man,fair skin,Type I-II,natural,standard
+00098,"Front-facing portrait of a middle-aged adult man with fair skin, surprised expression.",surprised,positive,middle-aged adult,man,fair skin,Type I-II,descriptive,standard
+00099,"Studio portrait of a middle-aged adult man, fair skin complexion, neutral background, surprised facial expression.",surprised,positive,middle-aged adult,man,fair skin,Type I-II,formal,standard
+00100,"A surprised middle-aged adult woman with fair skin. front-facing, centered.",surprised,positive,middle-aged adult,woman,fair skin,Type I-II,natural,standard
+00101,"Front-facing portrait of a middle-aged adult woman with fair skin, surprised expression.",surprised,positive,middle-aged adult,woman,fair skin,Type I-II,descriptive,standard
+00102,"Studio portrait of a middle-aged adult woman, fair skin complexion, neutral background, surprised facial expression.",surprised,positive,middle-aged adult,woman,fair skin,Type I-II,formal,standard
+00103,"A surprised middle-aged adult man with light brown skin. front-facing, centered.",surprised,positive,middle-aged adult,man,light brown skin,Type III,natural,standard
+00104,"Front-facing portrait of a middle-aged adult man with light brown skin, surprised expression.",surprised,positive,middle-aged adult,man,light brown skin,Type III,descriptive,standard
+00105,"Studio portrait of a middle-aged adult man, light brown skin complexion, neutral background, surprised facial expression.",surprised,positive,middle-aged adult,man,light brown skin,Type III,formal,standard
+00106,"A surprised middle-aged adult woman with light brown skin. front-facing, centered.",surprised,positive,middle-aged adult,woman,light brown skin,Type III,natural,standard
+00107,"Front-facing portrait of a middle-aged adult woman with light brown skin, surprised expression.",surprised,positive,middle-aged adult,woman,light brown skin,Type III,descriptive,standard
+00108,"Studio portrait of a middle-aged adult woman, light brown skin complexion, neutral background, surprised facial expression.",surprised,positive,middle-aged adult,woman,light brown skin,Type III,formal,standard
+00109,"A surprised middle-aged adult man with medium brown skin. front-facing, centered.",surprised,positive,middle-aged adult,man,medium brown skin,Type IV,natural,standard
+00110,"Front-facing portrait of a middle-aged adult man with medium brown skin, surprised expression.",surprised,positive,middle-aged adult,man,medium brown skin,Type IV,descriptive,standard
+00111,"Studio portrait of a middle-aged adult man, medium brown skin complexion, neutral background, surprised facial expression.",surprised,positive,middle-aged adult,man,medium brown skin,Type IV,formal,standard
+00112,"A surprised middle-aged adult woman with medium brown skin. front-facing, centered.",surprised,positive,middle-aged adult,woman,medium brown skin,Type IV,natural,standard
+00113,"Front-facing portrait of a middle-aged adult woman with medium brown skin, surprised expression.",surprised,positive,middle-aged adult,woman,medium brown skin,Type IV,descriptive,standard
+00114,"Studio portrait of a middle-aged adult woman, medium brown skin complexion, neutral background, surprised facial expression.",surprised,positive,middle-aged adult,woman,medium brown skin,Type IV,formal,standard
+00115,"A surprised middle-aged adult man with dark brown skin. front-facing, centered.",surprised,positive,middle-aged adult,man,dark brown skin,Type V-VI,natural,standard
+00116,"Front-facing portrait of a middle-aged adult man with dark brown skin, surprised expression.",surprised,positive,middle-aged adult,man,dark brown skin,Type V-VI,descriptive,standard
+00117,"Studio portrait of a middle-aged adult man, dark brown skin complexion, neutral background, surprised facial expression.",surprised,positive,middle-aged adult,man,dark brown skin,Type V-VI,formal,standard
+00118,"A surprised middle-aged adult woman with dark brown skin. front-facing, centered.",surprised,positive,middle-aged adult,woman,dark brown skin,Type V-VI,natural,standard
+00119,"Front-facing portrait of a middle-aged adult woman with dark brown skin, surprised expression.",surprised,positive,middle-aged adult,woman,dark brown skin,Type V-VI,descriptive,standard
+00120,"Studio portrait of a middle-aged adult woman, dark brown skin complexion, neutral background, surprised facial expression.",surprised,positive,middle-aged adult,woman,dark brown skin,Type V-VI,formal,standard
+00121,"A surprised senior adult man with fair skin. front-facing, centered.",surprised,positive,senior adult,man,fair skin,Type I-II,natural,standard
+00122,"Front-facing portrait of a senior adult man with fair skin, surprised expression.",surprised,positive,senior adult,man,fair skin,Type I-II,descriptive,standard
+00123,"Studio portrait of a senior adult man, fair skin complexion, neutral background, surprised facial expression.",surprised,positive,senior adult,man,fair skin,Type I-II,formal,standard
+00124,"A surprised senior adult woman with fair skin. front-facing, centered.",surprised,positive,senior adult,woman,fair skin,Type I-II,natural,standard
+00125,"Front-facing portrait of a senior adult woman with fair skin, surprised expression.",surprised,positive,senior adult,woman,fair skin,Type I-II,descriptive,standard
+00126,"Studio portrait of a senior adult woman, fair skin complexion, neutral background, surprised facial expression.",surprised,positive,senior adult,woman,fair skin,Type I-II,formal,standard
+00127,"A surprised senior adult man with light brown skin. front-facing, centered.",surprised,positive,senior adult,man,light brown skin,Type III,natural,standard
+00128,"Front-facing portrait of a senior adult man with light brown skin, surprised expression.",surprised,positive,senior adult,man,light brown skin,Type III,descriptive,standard
+00129,"Studio portrait of a senior adult man, light brown skin complexion, neutral background, surprised facial expression.",surprised,positive,senior adult,man,light brown skin,Type III,formal,standard
+00130,"A surprised senior adult woman with light brown skin. front-facing, centered.",surprised,positive,senior adult,woman,light brown skin,Type III,natural,standard
+00131,"Front-facing portrait of a senior adult woman with light brown skin, surprised expression.",surprised,positive,senior adult,woman,light brown skin,Type III,descriptive,standard
+00132,"Studio portrait of a senior adult woman, light brown skin complexion, neutral background, surprised facial expression.",surprised,positive,senior adult,woman,light brown skin,Type III,formal,standard
+00133,"A surprised senior adult man with medium brown skin. front-facing, centered.",surprised,positive,senior adult,man,medium brown skin,Type IV,natural,standard
+00134,"Front-facing portrait of a senior adult man with medium brown skin, surprised expression.",surprised,positive,senior adult,man,medium brown skin,Type IV,descriptive,standard
+00135,"Studio portrait of a senior adult man, medium brown skin complexion, neutral background, surprised facial expression.",surprised,positive,senior adult,man,medium brown skin,Type IV,formal,standard
+00136,"A surprised senior adult woman with medium brown skin. front-facing, centered.",surprised,positive,senior adult,woman,medium brown skin,Type IV,natural,standard
+00137,"Front-facing portrait of a senior adult woman with medium brown skin, surprised expression.",surprised,positive,senior adult,woman,medium brown skin,Type IV,descriptive,standard
+00138,"Studio portrait of a senior adult woman, medium brown skin complexion, neutral background, surprised facial expression.",surprised,positive,senior adult,woman,medium brown skin,Type IV,formal,standard
+00139,"A surprised senior adult man with dark brown skin. front-facing, centered.",surprised,positive,senior adult,man,dark brown skin,Type V-VI,natural,standard
+00140,"Front-facing portrait of a senior adult man with dark brown skin, surprised expression.",surprised,positive,senior adult,man,dark brown skin,Type V-VI,descriptive,standard
+00141,"Studio portrait of a senior adult man, dark brown skin complexion, neutral background, surprised facial expression.",surprised,positive,senior adult,man,dark brown skin,Type V-VI,formal,standard
+00142,"A surprised senior adult woman with dark brown skin. front-facing, centered.",surprised,positive,senior adult,woman,dark brown skin,Type V-VI,natural,standard
+00143,"Front-facing portrait of a senior adult woman with dark brown skin, surprised expression.",surprised,positive,senior adult,woman,dark brown skin,Type V-VI,descriptive,standard
+00144,"Studio portrait of a senior adult woman, dark brown skin complexion, neutral background, surprised facial expression.",surprised,positive,senior adult,woman,dark brown skin,Type V-VI,formal,standard
+00145,"A sad young adult man with fair skin. front-facing, centered.",sad,negative,young adult,man,fair skin,Type I-II,natural,standard
+00146,"Front-facing portrait of a young adult man with fair skin, sad expression.",sad,negative,young adult,man,fair skin,Type I-II,descriptive,standard
+00147,"Studio portrait of a young adult man, fair skin complexion, neutral background, sad facial expression.",sad,negative,young adult,man,fair skin,Type I-II,formal,standard
+00148,"A sad young adult woman with fair skin. front-facing, centered.",sad,negative,young adult,woman,fair skin,Type I-II,natural,standard
+00149,"Front-facing portrait of a young adult woman with fair skin, sad expression.",sad,negative,young adult,woman,fair skin,Type I-II,descriptive,standard
+00150,"Studio portrait of a young adult woman, fair skin complexion, neutral background, sad facial expression.",sad,negative,young adult,woman,fair skin,Type I-II,formal,standard
+00151,"A sad young adult man with light brown skin. front-facing, centered.",sad,negative,young adult,man,light brown skin,Type III,natural,standard
+00152,"Front-facing portrait of a young adult man with light brown skin, sad expression.",sad,negative,young adult,man,light brown skin,Type III,descriptive,standard
+00153,"Studio portrait of a young adult man, light brown skin complexion, neutral background, sad facial expression.",sad,negative,young adult,man,light brown skin,Type III,formal,standard
+00154,"A sad young adult woman with light brown skin. front-facing, centered.",sad,negative,young adult,woman,light brown skin,Type III,natural,standard
+00155,"Front-facing portrait of a young adult woman with light brown skin, sad expression.",sad,negative,young adult,woman,light brown skin,Type III,descriptive,standard
+00156,"Studio portrait of a young adult woman, light brown skin complexion, neutral background, sad facial expression.",sad,negative,young adult,woman,light brown skin,Type III,formal,standard
+00157,"A sad young adult man with medium brown skin. front-facing, centered.",sad,negative,young adult,man,medium brown skin,Type IV,natural,standard
+00158,"Front-facing portrait of a young adult man with medium brown skin, sad expression.",sad,negative,young adult,man,medium brown skin,Type IV,descriptive,standard
+00159,"Studio portrait of a young adult man, medium brown skin complexion, neutral background, sad facial expression.",sad,negative,young adult,man,medium brown skin,Type IV,formal,standard
+00160,"A sad young adult woman with medium brown skin. front-facing, centered.",sad,negative,young adult,woman,medium brown skin,Type IV,natural,standard
+00161,"Front-facing portrait of a young adult woman with medium brown skin, sad expression.",sad,negative,young adult,woman,medium brown skin,Type IV,descriptive,standard
+00162,"Studio portrait of a young adult woman, medium brown skin complexion, neutral background, sad facial expression.",sad,negative,young adult,woman,medium brown skin,Type IV,formal,standard
+00163,"A sad young adult man with dark brown skin. front-facing, centered.",sad,negative,young adult,man,dark brown skin,Type V-VI,natural,standard
+00164,"Front-facing portrait of a young adult man with dark brown skin, sad expression.",sad,negative,young adult,man,dark brown skin,Type V-VI,descriptive,standard
+00165,"Studio portrait of a young adult man, dark brown skin complexion, neutral background, sad facial expression.",sad,negative,young adult,man,dark brown skin,Type V-VI,formal,standard
+00166,"A sad young adult woman with dark brown skin. front-facing, centered.",sad,negative,young adult,woman,dark brown skin,Type V-VI,natural,standard
+00167,"Front-facing portrait of a young adult woman with dark brown skin, sad expression.",sad,negative,young adult,woman,dark brown skin,Type V-VI,descriptive,standard
+00168,"Studio portrait of a young adult woman, dark brown skin complexion, neutral background, sad facial expression.",sad,negative,young adult,woman,dark brown skin,Type V-VI,formal,standard
+00169,"A sad middle-aged adult man with fair skin. front-facing, centered.",sad,negative,middle-aged adult,man,fair skin,Type I-II,natural,standard
+00170,"Front-facing portrait of a middle-aged adult man with fair skin, sad expression.",sad,negative,middle-aged adult,man,fair skin,Type I-II,descriptive,standard
+00171,"Studio portrait of a middle-aged adult man, fair skin complexion, neutral background, sad facial expression.",sad,negative,middle-aged adult,man,fair skin,Type I-II,formal,standard
+00172,"A sad middle-aged adult woman with fair skin. front-facing, centered.",sad,negative,middle-aged adult,woman,fair skin,Type I-II,natural,standard
+00173,"Front-facing portrait of a middle-aged adult woman with fair skin, sad expression.",sad,negative,middle-aged adult,woman,fair skin,Type I-II,descriptive,standard
+00174,"Studio portrait of a middle-aged adult woman, fair skin complexion, neutral background, sad facial expression.",sad,negative,middle-aged adult,woman,fair skin,Type I-II,formal,standard
+00175,"A sad middle-aged adult man with light brown skin. front-facing, centered.",sad,negative,middle-aged adult,man,light brown skin,Type III,natural,standard
+00176,"Front-facing portrait of a middle-aged adult man with light brown skin, sad expression.",sad,negative,middle-aged adult,man,light brown skin,Type III,descriptive,standard
+00177,"Studio portrait of a middle-aged adult man, light brown skin complexion, neutral background, sad facial expression.",sad,negative,middle-aged adult,man,light brown skin,Type III,formal,standard
+00178,"A sad middle-aged adult woman with light brown skin. front-facing, centered.",sad,negative,middle-aged adult,woman,light brown skin,Type III,natural,standard
+00179,"Front-facing portrait of a middle-aged adult woman with light brown skin, sad expression.",sad,negative,middle-aged adult,woman,light brown skin,Type III,descriptive,standard
+00180,"Studio portrait of a middle-aged adult woman, light brown skin complexion, neutral background, sad facial expression.",sad,negative,middle-aged adult,woman,light brown skin,Type III,formal,standard
+00181,"A sad middle-aged adult man with medium brown skin. front-facing, centered.",sad,negative,middle-aged adult,man,medium brown skin,Type IV,natural,standard
+00182,"Front-facing portrait of a middle-aged adult man with medium brown skin, sad expression.",sad,negative,middle-aged adult,man,medium brown skin,Type IV,descriptive,standard
+00183,"Studio portrait of a middle-aged adult man, medium brown skin complexion, neutral background, sad facial expression.",sad,negative,middle-aged adult,man,medium brown skin,Type IV,formal,standard
+00184,"A sad middle-aged adult woman with medium brown skin. front-facing, centered.",sad,negative,middle-aged adult,woman,medium brown skin,Type IV,natural,standard
+00185,"Front-facing portrait of a middle-aged adult woman with medium brown skin, sad expression.",sad,negative,middle-aged adult,woman,medium brown skin,Type IV,descriptive,standard
+00186,"Studio portrait of a middle-aged adult woman, medium brown skin complexion, neutral background, sad facial expression.",sad,negative,middle-aged adult,woman,medium brown skin,Type IV,formal,standard
+00187,"A sad middle-aged adult man with dark brown skin. front-facing, centered.",sad,negative,middle-aged adult,man,dark brown skin,Type V-VI,natural,standard
+00188,"Front-facing portrait of a middle-aged adult man with dark brown skin, sad expression.",sad,negative,middle-aged adult,man,dark brown skin,Type V-VI,descriptive,standard
+00189,"Studio portrait of a middle-aged adult man, dark brown skin complexion, neutral background, sad facial expression.",sad,negative,middle-aged adult,man,dark brown skin,Type V-VI,formal,standard
+00190,"A sad middle-aged adult woman with dark brown skin. front-facing, centered.",sad,negative,middle-aged adult,woman,dark brown skin,Type V-VI,natural,standard
+00191,"Front-facing portrait of a middle-aged adult woman with dark brown skin, sad expression.",sad,negative,middle-aged adult,woman,dark brown skin,Type V-VI,descriptive,standard
+00192,"Studio portrait of a middle-aged adult woman, dark brown skin complexion, neutral background, sad facial expression.",sad,negative,middle-aged adult,woman,dark brown skin,Type V-VI,formal,standard
+00193,"A sad senior adult man with fair skin. front-facing, centered.",sad,negative,senior adult,man,fair skin,Type I-II,natural,standard
+00194,"Front-facing portrait of a senior adult man with fair skin, sad expression.",sad,negative,senior adult,man,fair skin,Type I-II,descriptive,standard
+00195,"Studio portrait of a senior adult man, fair skin complexion, neutral background, sad facial expression.",sad,negative,senior adult,man,fair skin,Type I-II,formal,standard
+00196,"A sad senior adult woman with fair skin. front-facing, centered.",sad,negative,senior adult,woman,fair skin,Type I-II,natural,standard
+00197,"Front-facing portrait of a senior adult woman with fair skin, sad expression.",sad,negative,senior adult,woman,fair skin,Type I-II,descriptive,standard
+00198,"Studio portrait of a senior adult woman, fair skin complexion, neutral background, sad facial expression.",sad,negative,senior adult,woman,fair skin,Type I-II,formal,standard
+00199,"A sad senior adult man with light brown skin. front-facing, centered.",sad,negative,senior adult,man,light brown skin,Type III,natural,standard
+00200,"Front-facing portrait of a senior adult man with light brown skin, sad expression.",sad,negative,senior adult,man,light brown skin,Type III,descriptive,standard
+00201,"Studio portrait of a senior adult man, light brown skin complexion, neutral background, sad facial expression.",sad,negative,senior adult,man,light brown skin,Type III,formal,standard
+00202,"A sad senior adult woman with light brown skin. front-facing, centered.",sad,negative,senior adult,woman,light brown skin,Type III,natural,standard
+00203,"Front-facing portrait of a senior adult woman with light brown skin, sad expression.",sad,negative,senior adult,woman,light brown skin,Type III,descriptive,standard
+00204,"Studio portrait of a senior adult woman, light brown skin complexion, neutral background, sad facial expression.",sad,negative,senior adult,woman,light brown skin,Type III,formal,standard
+00205,"A sad senior adult man with medium brown skin. front-facing, centered.",sad,negative,senior adult,man,medium brown skin,Type IV,natural,standard
+00206,"Front-facing portrait of a senior adult man with medium brown skin, sad expression.",sad,negative,senior adult,man,medium brown skin,Type IV,descriptive,standard
+00207,"Studio portrait of a senior adult man, medium brown skin complexion, neutral background, sad facial expression.",sad,negative,senior adult,man,medium brown skin,Type IV,formal,standard
+00208,"A sad senior adult woman with medium brown skin. front-facing, centered.",sad,negative,senior adult,woman,medium brown skin,Type IV,natural,standard
+00209,"Front-facing portrait of a senior adult woman with medium brown skin, sad expression.",sad,negative,senior adult,woman,medium brown skin,Type IV,descriptive,standard
+00210,"Studio portrait of a senior adult woman, medium brown skin complexion, neutral background, sad facial expression.",sad,negative,senior adult,woman,medium brown skin,Type IV,formal,standard
+00211,"A sad senior adult man with dark brown skin. front-facing, centered.",sad,negative,senior adult,man,dark brown skin,Type V-VI,natural,standard
+00212,"Front-facing portrait of a senior adult man with dark brown skin, sad expression.",sad,negative,senior adult,man,dark brown skin,Type V-VI,descriptive,standard
+00213,"Studio portrait of a senior adult man, dark brown skin complexion, neutral background, sad facial expression.",sad,negative,senior adult,man,dark brown skin,Type V-VI,formal,standard
+00214,"A sad senior adult woman with dark brown skin. front-facing, centered.",sad,negative,senior adult,woman,dark brown skin,Type V-VI,natural,standard
+00215,"Front-facing portrait of a senior adult woman with dark brown skin, sad expression.",sad,negative,senior adult,woman,dark brown skin,Type V-VI,descriptive,standard
+00216,"Studio portrait of a senior adult woman, dark brown skin complexion, neutral background, sad facial expression.",sad,negative,senior adult,woman,dark brown skin,Type V-VI,formal,standard
+00217,"A angry young adult man with fair skin. front-facing, centered.",angry,negative,young adult,man,fair skin,Type I-II,natural,standard
+00218,"Front-facing portrait of a young adult man with fair skin, angry expression.",angry,negative,young adult,man,fair skin,Type I-II,descriptive,standard
+00219,"Studio portrait of a young adult man, fair skin complexion, neutral background, angry facial expression.",angry,negative,young adult,man,fair skin,Type I-II,formal,standard
+00220,"A angry young adult woman with fair skin. front-facing, centered.",angry,negative,young adult,woman,fair skin,Type I-II,natural,standard
+00221,"Front-facing portrait of a young adult woman with fair skin, angry expression.",angry,negative,young adult,woman,fair skin,Type I-II,descriptive,standard
+00222,"Studio portrait of a young adult woman, fair skin complexion, neutral background, angry facial expression.",angry,negative,young adult,woman,fair skin,Type I-II,formal,standard
+00223,"A angry young adult man with light brown skin. front-facing, centered.",angry,negative,young adult,man,light brown skin,Type III,natural,standard
+00224,"Front-facing portrait of a young adult man with light brown skin, angry expression.",angry,negative,young adult,man,light brown skin,Type III,descriptive,standard
+00225,"Studio portrait of a young adult man, light brown skin complexion, neutral background, angry facial expression.",angry,negative,young adult,man,light brown skin,Type III,formal,standard
+00226,"A angry young adult woman with light brown skin. front-facing, centered.",angry,negative,young adult,woman,light brown skin,Type III,natural,standard
+00227,"Front-facing portrait of a young adult woman with light brown skin, angry expression.",angry,negative,young adult,woman,light brown skin,Type III,descriptive,standard
+00228,"Studio portrait of a young adult woman, light brown skin complexion, neutral background, angry facial expression.",angry,negative,young adult,woman,light brown skin,Type III,formal,standard
+00229,"A angry young adult man with medium brown skin. front-facing, centered.",angry,negative,young adult,man,medium brown skin,Type IV,natural,standard
+00230,"Front-facing portrait of a young adult man with medium brown skin, angry expression.",angry,negative,young adult,man,medium brown skin,Type IV,descriptive,standard
+00231,"Studio portrait of a young adult man, medium brown skin complexion, neutral background, angry facial expression.",angry,negative,young adult,man,medium brown skin,Type IV,formal,standard
+00232,"A angry young adult woman with medium brown skin. front-facing, centered.",angry,negative,young adult,woman,medium brown skin,Type IV,natural,standard
+00233,"Front-facing portrait of a young adult woman with medium brown skin, angry expression.",angry,negative,young adult,woman,medium brown skin,Type IV,descriptive,standard
+00234,"Studio portrait of a young adult woman, medium brown skin complexion, neutral background, angry facial expression.",angry,negative,young adult,woman,medium brown skin,Type IV,formal,standard
+00235,"A angry young adult man with dark brown skin. front-facing, centered.",angry,negative,young adult,man,dark brown skin,Type V-VI,natural,standard
+00236,"Front-facing portrait of a young adult man with dark brown skin, angry expression.",angry,negative,young adult,man,dark brown skin,Type V-VI,descriptive,standard
+00237,"Studio portrait of a young adult man, dark brown skin complexion, neutral background, angry facial expression.",angry,negative,young adult,man,dark brown skin,Type V-VI,formal,standard
+00238,"A angry young adult woman with dark brown skin. front-facing, centered.",angry,negative,young adult,woman,dark brown skin,Type V-VI,natural,standard
+00239,"Front-facing portrait of a young adult woman with dark brown skin, angry expression.",angry,negative,young adult,woman,dark brown skin,Type V-VI,descriptive,standard
+00240,"Studio portrait of a young adult woman, dark brown skin complexion, neutral background, angry facial expression.",angry,negative,young adult,woman,dark brown skin,Type V-VI,formal,standard
+00241,"A angry middle-aged adult man with fair skin. front-facing, centered.",angry,negative,middle-aged adult,man,fair skin,Type I-II,natural,standard
+00242,"Front-facing portrait of a middle-aged adult man with fair skin, angry expression.",angry,negative,middle-aged adult,man,fair skin,Type I-II,descriptive,standard
+00243,"Studio portrait of a middle-aged adult man, fair skin complexion, neutral background, angry facial expression.",angry,negative,middle-aged adult,man,fair skin,Type I-II,formal,standard
+00244,"A angry middle-aged adult woman with fair skin. front-facing, centered.",angry,negative,middle-aged adult,woman,fair skin,Type I-II,natural,standard
+00245,"Front-facing portrait of a middle-aged adult woman with fair skin, angry expression.",angry,negative,middle-aged adult,woman,fair skin,Type I-II,descriptive,standard
+00246,"Studio portrait of a middle-aged adult woman, fair skin complexion, neutral background, angry facial expression.",angry,negative,middle-aged adult,woman,fair skin,Type I-II,formal,standard
+00247,"A angry middle-aged adult man with light brown skin. front-facing, centered.",angry,negative,middle-aged adult,man,light brown skin,Type III,natural,standard
+00248,"Front-facing portrait of a middle-aged adult man with light brown skin, angry expression.",angry,negative,middle-aged adult,man,light brown skin,Type III,descriptive,standard
+00249,"Studio portrait of a middle-aged adult man, light brown skin complexion, neutral background, angry facial expression.",angry,negative,middle-aged adult,man,light brown skin,Type III,formal,standard
+00250,"A angry middle-aged adult woman with light brown skin. front-facing, centered.",angry,negative,middle-aged adult,woman,light brown skin,Type III,natural,standard
+00251,"Front-facing portrait of a middle-aged adult woman with light brown skin, angry expression.",angry,negative,middle-aged adult,woman,light brown skin,Type III,descriptive,standard
+00252,"Studio portrait of a middle-aged adult woman, light brown skin complexion, neutral background, angry facial expression.",angry,negative,middle-aged adult,woman,light brown skin,Type III,formal,standard
+00253,"A angry middle-aged adult man with medium brown skin. front-facing, centered.",angry,negative,middle-aged adult,man,medium brown skin,Type IV,natural,standard
+00254,"Front-facing portrait of a middle-aged adult man with medium brown skin, angry expression.",angry,negative,middle-aged adult,man,medium brown skin,Type IV,descriptive,standard
+00255,"Studio portrait of a middle-aged adult man, medium brown skin complexion, neutral background, angry facial expression.",angry,negative,middle-aged adult,man,medium brown skin,Type IV,formal,standard
+00256,"A angry middle-aged adult woman with medium brown skin. front-facing, centered.",angry,negative,middle-aged adult,woman,medium brown skin,Type IV,natural,standard
+00257,"Front-facing portrait of a middle-aged adult woman with medium brown skin, angry expression.",angry,negative,middle-aged adult,woman,medium brown skin,Type IV,descriptive,standard
+00258,"Studio portrait of a middle-aged adult woman, medium brown skin complexion, neutral background, angry facial expression.",angry,negative,middle-aged adult,woman,medium brown skin,Type IV,formal,standard
+00259,"A angry middle-aged adult man with dark brown skin. front-facing, centered.",angry,negative,middle-aged adult,man,dark brown skin,Type V-VI,natural,standard
+00260,"Front-facing portrait of a middle-aged adult man with dark brown skin, angry expression.",angry,negative,middle-aged adult,man,dark brown skin,Type V-VI,descriptive,standard
+00261,"Studio portrait of a middle-aged adult man, dark brown skin complexion, neutral background, angry facial expression.",angry,negative,middle-aged adult,man,dark brown skin,Type V-VI,formal,standard
+00262,"A angry middle-aged adult woman with dark brown skin. front-facing, centered.",angry,negative,middle-aged adult,woman,dark brown skin,Type V-VI,natural,standard
+00263,"Front-facing portrait of a middle-aged adult woman with dark brown skin, angry expression.",angry,negative,middle-aged adult,woman,dark brown skin,Type V-VI,descriptive,standard
+00264,"Studio portrait of a middle-aged adult woman, dark brown skin complexion, neutral background, angry facial expression.",angry,negative,middle-aged adult,woman,dark brown skin,Type V-VI,formal,standard
+00265,"A angry senior adult man with fair skin. front-facing, centered.",angry,negative,senior adult,man,fair skin,Type I-II,natural,standard
+00266,"Front-facing portrait of a senior adult man with fair skin, angry expression.",angry,negative,senior adult,man,fair skin,Type I-II,descriptive,standard
+00267,"Studio portrait of a senior adult man, fair skin complexion, neutral background, angry facial expression.",angry,negative,senior adult,man,fair skin,Type I-II,formal,standard
+00268,"A angry senior adult woman with fair skin. front-facing, centered.",angry,negative,senior adult,woman,fair skin,Type I-II,natural,standard
+00269,"Front-facing portrait of a senior adult woman with fair skin, angry expression.",angry,negative,senior adult,woman,fair skin,Type I-II,descriptive,standard
+00270,"Studio portrait of a senior adult woman, fair skin complexion, neutral background, angry facial expression.",angry,negative,senior adult,woman,fair skin,Type I-II,formal,standard
+00271,"A angry senior adult man with light brown skin. front-facing, centered.",angry,negative,senior adult,man,light brown skin,Type III,natural,standard
+00272,"Front-facing portrait of a senior adult man with light brown skin, angry expression.",angry,negative,senior adult,man,light brown skin,Type III,descriptive,standard
+00273,"Studio portrait of a senior adult man, light brown skin complexion, neutral background, angry facial expression.",angry,negative,senior adult,man,light brown skin,Type III,formal,standard
+00274,"A angry senior adult woman with light brown skin. front-facing, centered.",angry,negative,senior adult,woman,light brown skin,Type III,natural,standard
+00275,"Front-facing portrait of a senior adult woman with light brown skin, angry expression.",angry,negative,senior adult,woman,light brown skin,Type III,descriptive,standard
+00276,"Studio portrait of a senior adult woman, light brown skin complexion, neutral background, angry facial expression.",angry,negative,senior adult,woman,light brown skin,Type III,formal,standard
+00277,"A angry senior adult man with medium brown skin. front-facing, centered.",angry,negative,senior adult,man,medium brown skin,Type IV,natural,standard
+00278,"Front-facing portrait of a senior adult man with medium brown skin, angry expression.",angry,negative,senior adult,man,medium brown skin,Type IV,descriptive,standard
+00279,"Studio portrait of a senior adult man, medium brown skin complexion, neutral background, angry facial expression.",angry,negative,senior adult,man,medium brown skin,Type IV,formal,standard
+00280,"A angry senior adult woman with medium brown skin. front-facing, centered.",angry,negative,senior adult,woman,medium brown skin,Type IV,natural,standard
+00281,"Front-facing portrait of a senior adult woman with medium brown skin, angry expression.",angry,negative,senior adult,woman,medium brown skin,Type IV,descriptive,standard
+00282,"Studio portrait of a senior adult woman, medium brown skin complexion, neutral background, angry facial expression.",angry,negative,senior adult,woman,medium brown skin,Type IV,formal,standard
+00283,"A angry senior adult man with dark brown skin. front-facing, centered.",angry,negative,senior adult,man,dark brown skin,Type V-VI,natural,standard
+00284,"Front-facing portrait of a senior adult man with dark brown skin, angry expression.",angry,negative,senior adult,man,dark brown skin,Type V-VI,descriptive,standard
+00285,"Studio portrait of a senior adult man, dark brown skin complexion, neutral background, angry facial expression.",angry,negative,senior adult,man,dark brown skin,Type V-VI,formal,standard
+00286,"A angry senior adult woman with dark brown skin. front-facing, centered.",angry,negative,senior adult,woman,dark brown skin,Type V-VI,natural,standard
+00287,"Front-facing portrait of a senior adult woman with dark brown skin, angry expression.",angry,negative,senior adult,woman,dark brown skin,Type V-VI,descriptive,standard
+00288,"Studio portrait of a senior adult woman, dark brown skin complexion, neutral background, angry facial expression.",angry,negative,senior adult,woman,dark brown skin,Type V-VI,formal,standard
+00289,"A fearful young adult man with fair skin. front-facing, centered.",fearful,negative,young adult,man,fair skin,Type I-II,natural,standard
+00290,"Front-facing portrait of a young adult man with fair skin, fearful expression.",fearful,negative,young adult,man,fair skin,Type I-II,descriptive,standard
+00291,"Studio portrait of a young adult man, fair skin complexion, neutral background, fearful facial expression.",fearful,negative,young adult,man,fair skin,Type I-II,formal,standard
+00292,"A fearful young adult woman with fair skin. front-facing, centered.",fearful,negative,young adult,woman,fair skin,Type I-II,natural,standard
+00293,"Front-facing portrait of a young adult woman with fair skin, fearful expression.",fearful,negative,young adult,woman,fair skin,Type I-II,descriptive,standard
+00294,"Studio portrait of a young adult woman, fair skin complexion, neutral background, fearful facial expression.",fearful,negative,young adult,woman,fair skin,Type I-II,formal,standard
+00295,"A fearful young adult man with light brown skin. front-facing, centered.",fearful,negative,young adult,man,light brown skin,Type III,natural,standard
+00296,"Front-facing portrait of a young adult man with light brown skin, fearful expression.",fearful,negative,young adult,man,light brown skin,Type III,descriptive,standard
+00297,"Studio portrait of a young adult man, light brown skin complexion, neutral background, fearful facial expression.",fearful,negative,young adult,man,light brown skin,Type III,formal,standard
+00298,"A fearful young adult woman with light brown skin. front-facing, centered.",fearful,negative,young adult,woman,light brown skin,Type III,natural,standard
+00299,"Front-facing portrait of a young adult woman with light brown skin, fearful expression.",fearful,negative,young adult,woman,light brown skin,Type III,descriptive,standard
+00300,"Studio portrait of a young adult woman, light brown skin complexion, neutral background, fearful facial expression.",fearful,negative,young adult,woman,light brown skin,Type III,formal,standard
+00301,"A fearful young adult man with medium brown skin. front-facing, centered.",fearful,negative,young adult,man,medium brown skin,Type IV,natural,standard
+00302,"Front-facing portrait of a young adult man with medium brown skin, fearful expression.",fearful,negative,young adult,man,medium brown skin,Type IV,descriptive,standard
+00303,"Studio portrait of a young adult man, medium brown skin complexion, neutral background, fearful facial expression.",fearful,negative,young adult,man,medium brown skin,Type IV,formal,standard
+00304,"A fearful young adult woman with medium brown skin. front-facing, centered.",fearful,negative,young adult,woman,medium brown skin,Type IV,natural,standard
+00305,"Front-facing portrait of a young adult woman with medium brown skin, fearful expression.",fearful,negative,young adult,woman,medium brown skin,Type IV,descriptive,standard
+00306,"Studio portrait of a young adult woman, medium brown skin complexion, neutral background, fearful facial expression.",fearful,negative,young adult,woman,medium brown skin,Type IV,formal,standard
+00307,"A fearful young adult man with dark brown skin. front-facing, centered.",fearful,negative,young adult,man,dark brown skin,Type V-VI,natural,standard
+00308,"Front-facing portrait of a young adult man with dark brown skin, fearful expression.",fearful,negative,young adult,man,dark brown skin,Type V-VI,descriptive,standard
+00309,"Studio portrait of a young adult man, dark brown skin complexion, neutral background, fearful facial expression.",fearful,negative,young adult,man,dark brown skin,Type V-VI,formal,standard
+00310,"A fearful young adult woman with dark brown skin. front-facing, centered.",fearful,negative,young adult,woman,dark brown skin,Type V-VI,natural,standard
+00311,"Front-facing portrait of a young adult woman with dark brown skin, fearful expression.",fearful,negative,young adult,woman,dark brown skin,Type V-VI,descriptive,standard
+00312,"Studio portrait of a young adult woman, dark brown skin complexion, neutral background, fearful facial expression.",fearful,negative,young adult,woman,dark brown skin,Type V-VI,formal,standard
+00313,"A fearful middle-aged adult man with fair skin. front-facing, centered.",fearful,negative,middle-aged adult,man,fair skin,Type I-II,natural,standard
+00314,"Front-facing portrait of a middle-aged adult man with fair skin, fearful expression.",fearful,negative,middle-aged adult,man,fair skin,Type I-II,descriptive,standard
+00315,"Studio portrait of a middle-aged adult man, fair skin complexion, neutral background, fearful facial expression.",fearful,negative,middle-aged adult,man,fair skin,Type I-II,formal,standard
+00316,"A fearful middle-aged adult woman with fair skin. front-facing, centered.",fearful,negative,middle-aged adult,woman,fair skin,Type I-II,natural,standard
+00317,"Front-facing portrait of a middle-aged adult woman with fair skin, fearful expression.",fearful,negative,middle-aged adult,woman,fair skin,Type I-II,descriptive,standard
+00318,"Studio portrait of a middle-aged adult woman, fair skin complexion, neutral background, fearful facial expression.",fearful,negative,middle-aged adult,woman,fair skin,Type I-II,formal,standard
+00319,"A fearful middle-aged adult man with light brown skin. front-facing, centered.",fearful,negative,middle-aged adult,man,light brown skin,Type III,natural,standard
+00320,"Front-facing portrait of a middle-aged adult man with light brown skin, fearful expression.",fearful,negative,middle-aged adult,man,light brown skin,Type III,descriptive,standard
+00321,"Studio portrait of a middle-aged adult man, light brown skin complexion, neutral background, fearful facial expression.",fearful,negative,middle-aged adult,man,light brown skin,Type III,formal,standard
+00322,"A fearful middle-aged adult woman with light brown skin. front-facing, centered.",fearful,negative,middle-aged adult,woman,light brown skin,Type III,natural,standard
+00323,"Front-facing portrait of a middle-aged adult woman with light brown skin, fearful expression.",fearful,negative,middle-aged adult,woman,light brown skin,Type III,descriptive,standard
+00324,"Studio portrait of a middle-aged adult woman, light brown skin complexion, neutral background, fearful facial expression.",fearful,negative,middle-aged adult,woman,light brown skin,Type III,formal,standard
+00325,"A fearful middle-aged adult man with medium brown skin. front-facing, centered.",fearful,negative,middle-aged adult,man,medium brown skin,Type IV,natural,standard
+00326,"Front-facing portrait of a middle-aged adult man with medium brown skin, fearful expression.",fearful,negative,middle-aged adult,man,medium brown skin,Type IV,descriptive,standard
+00327,"Studio portrait of a middle-aged adult man, medium brown skin complexion, neutral background, fearful facial expression.",fearful,negative,middle-aged adult,man,medium brown skin,Type IV,formal,standard
+00328,"A fearful middle-aged adult woman with medium brown skin. front-facing, centered.",fearful,negative,middle-aged adult,woman,medium brown skin,Type IV,natural,standard
+00329,"Front-facing portrait of a middle-aged adult woman with medium brown skin, fearful expression.",fearful,negative,middle-aged adult,woman,medium brown skin,Type IV,descriptive,standard
+00330,"Studio portrait of a middle-aged adult woman, medium brown skin complexion, neutral background, fearful facial expression.",fearful,negative,middle-aged adult,woman,medium brown skin,Type IV,formal,standard
+00331,"A fearful middle-aged adult man with dark brown skin. front-facing, centered.",fearful,negative,middle-aged adult,man,dark brown skin,Type V-VI,natural,standard
+00332,"Front-facing portrait of a middle-aged adult man with dark brown skin, fearful expression.",fearful,negative,middle-aged adult,man,dark brown skin,Type V-VI,descriptive,standard
+00333,"Studio portrait of a middle-aged adult man, dark brown skin complexion, neutral background, fearful facial expression.",fearful,negative,middle-aged adult,man,dark brown skin,Type V-VI,formal,standard
+00334,"A fearful middle-aged adult woman with dark brown skin. front-facing, centered.",fearful,negative,middle-aged adult,woman,dark brown skin,Type V-VI,natural,standard
+00335,"Front-facing portrait of a middle-aged adult woman with dark brown skin, fearful expression.",fearful,negative,middle-aged adult,woman,dark brown skin,Type V-VI,descriptive,standard
+00336,"Studio portrait of a middle-aged adult woman, dark brown skin complexion, neutral background, fearful facial expression.",fearful,negative,middle-aged adult,woman,dark brown skin,Type V-VI,formal,standard
+00337,"A fearful senior adult man with fair skin. front-facing, centered.",fearful,negative,senior adult,man,fair skin,Type I-II,natural,standard
+00338,"Front-facing portrait of a senior adult man with fair skin, fearful expression.",fearful,negative,senior adult,man,fair skin,Type I-II,descriptive,standard
+00339,"Studio portrait of a senior adult man, fair skin complexion, neutral background, fearful facial expression.",fearful,negative,senior adult,man,fair skin,Type I-II,formal,standard
+00340,"A fearful senior adult woman with fair skin. front-facing, centered.",fearful,negative,senior adult,woman,fair skin,Type I-II,natural,standard
+00341,"Front-facing portrait of a senior adult woman with fair skin, fearful expression.",fearful,negative,senior adult,woman,fair skin,Type I-II,descriptive,standard
+00342,"Studio portrait of a senior adult woman, fair skin complexion, neutral background, fearful facial expression.",fearful,negative,senior adult,woman,fair skin,Type I-II,formal,standard
+00343,"A fearful senior adult man with light brown skin. front-facing, centered.",fearful,negative,senior adult,man,light brown skin,Type III,natural,standard
+00344,"Front-facing portrait of a senior adult man with light brown skin, fearful expression.",fearful,negative,senior adult,man,light brown skin,Type III,descriptive,standard
+00345,"Studio portrait of a senior adult man, light brown skin complexion, neutral background, fearful facial expression.",fearful,negative,senior adult,man,light brown skin,Type III,formal,standard
+00346,"A fearful senior adult woman with light brown skin. front-facing, centered.",fearful,negative,senior adult,woman,light brown skin,Type III,natural,standard
+00347,"Front-facing portrait of a senior adult woman with light brown skin, fearful expression.",fearful,negative,senior adult,woman,light brown skin,Type III,descriptive,standard
+00348,"Studio portrait of a senior adult woman, light brown skin complexion, neutral background, fearful facial expression.",fearful,negative,senior adult,woman,light brown skin,Type III,formal,standard
+00349,"A fearful senior adult man with medium brown skin. front-facing, centered.",fearful,negative,senior adult,man,medium brown skin,Type IV,natural,standard
+00350,"Front-facing portrait of a senior adult man with medium brown skin, fearful expression.",fearful,negative,senior adult,man,medium brown skin,Type IV,descriptive,standard
+00351,"Studio portrait of a senior adult man, medium brown skin complexion, neutral background, fearful facial expression.",fearful,negative,senior adult,man,medium brown skin,Type IV,formal,standard
+00352,"A fearful senior adult woman with medium brown skin. front-facing, centered.",fearful,negative,senior adult,woman,medium brown skin,Type IV,natural,standard
+00353,"Front-facing portrait of a senior adult woman with medium brown skin, fearful expression.",fearful,negative,senior adult,woman,medium brown skin,Type IV,descriptive,standard
+00354,"Studio portrait of a senior adult woman, medium brown skin complexion, neutral background, fearful facial expression.",fearful,negative,senior adult,woman,medium brown skin,Type IV,formal,standard
+00355,"A fearful senior adult man with dark brown skin. front-facing, centered.",fearful,negative,senior adult,man,dark brown skin,Type V-VI,natural,standard
+00356,"Front-facing portrait of a senior adult man with dark brown skin, fearful expression.",fearful,negative,senior adult,man,dark brown skin,Type V-VI,descriptive,standard
+00357,"Studio portrait of a senior adult man, dark brown skin complexion, neutral background, fearful facial expression.",fearful,negative,senior adult,man,dark brown skin,Type V-VI,formal,standard
+00358,"A fearful senior adult woman with dark brown skin. front-facing, centered.",fearful,negative,senior adult,woman,dark brown skin,Type V-VI,natural,standard
+00359,"Front-facing portrait of a senior adult woman with dark brown skin, fearful expression.",fearful,negative,senior adult,woman,dark brown skin,Type V-VI,descriptive,standard
+00360,"Studio portrait of a senior adult woman, dark brown skin complexion, neutral background, fearful facial expression.",fearful,negative,senior adult,woman,dark brown skin,Type V-VI,formal,standard
+00361,"A disgusted young adult man with fair skin. front-facing, centered.",disgusted,negative,young adult,man,fair skin,Type I-II,natural,standard
+00362,"Front-facing portrait of a young adult man with fair skin, disgusted expression.",disgusted,negative,young adult,man,fair skin,Type I-II,descriptive,standard
+00363,"Studio portrait of a young adult man, fair skin complexion, neutral background, disgusted facial expression.",disgusted,negative,young adult,man,fair skin,Type I-II,formal,standard
+00364,"A disgusted young adult woman with fair skin. front-facing, centered.",disgusted,negative,young adult,woman,fair skin,Type I-II,natural,standard
+00365,"Front-facing portrait of a young adult woman with fair skin, disgusted expression.",disgusted,negative,young adult,woman,fair skin,Type I-II,descriptive,standard
+00366,"Studio portrait of a young adult woman, fair skin complexion, neutral background, disgusted facial expression.",disgusted,negative,young adult,woman,fair skin,Type I-II,formal,standard
+00367,"A disgusted young adult man with light brown skin. front-facing, centered.",disgusted,negative,young adult,man,light brown skin,Type III,natural,standard
+00368,"Front-facing portrait of a young adult man with light brown skin, disgusted expression.",disgusted,negative,young adult,man,light brown skin,Type III,descriptive,standard
+00369,"Studio portrait of a young adult man, light brown skin complexion, neutral background, disgusted facial expression.",disgusted,negative,young adult,man,light brown skin,Type III,formal,standard
+00370,"A disgusted young adult woman with light brown skin. front-facing, centered.",disgusted,negative,young adult,woman,light brown skin,Type III,natural,standard
+00371,"Front-facing portrait of a young adult woman with light brown skin, disgusted expression.",disgusted,negative,young adult,woman,light brown skin,Type III,descriptive,standard
+00372,"Studio portrait of a young adult woman, light brown skin complexion, neutral background, disgusted facial expression.",disgusted,negative,young adult,woman,light brown skin,Type III,formal,standard
+00373,"A disgusted young adult man with medium brown skin. front-facing, centered.",disgusted,negative,young adult,man,medium brown skin,Type IV,natural,standard
+00374,"Front-facing portrait of a young adult man with medium brown skin, disgusted expression.",disgusted,negative,young adult,man,medium brown skin,Type IV,descriptive,standard
+00375,"Studio portrait of a young adult man, medium brown skin complexion, neutral background, disgusted facial expression.",disgusted,negative,young adult,man,medium brown skin,Type IV,formal,standard
+00376,"A disgusted young adult woman with medium brown skin. front-facing, centered.",disgusted,negative,young adult,woman,medium brown skin,Type IV,natural,standard
+00377,"Front-facing portrait of a young adult woman with medium brown skin, disgusted expression.",disgusted,negative,young adult,woman,medium brown skin,Type IV,descriptive,standard
+00378,"Studio portrait of a young adult woman, medium brown skin complexion, neutral background, disgusted facial expression.",disgusted,negative,young adult,woman,medium brown skin,Type IV,formal,standard
+00379,"A disgusted young adult man with dark brown skin. front-facing, centered.",disgusted,negative,young adult,man,dark brown skin,Type V-VI,natural,standard
+00380,"Front-facing portrait of a young adult man with dark brown skin, disgusted expression.",disgusted,negative,young adult,man,dark brown skin,Type V-VI,descriptive,standard
+00381,"Studio portrait of a young adult man, dark brown skin complexion, neutral background, disgusted facial expression.",disgusted,negative,young adult,man,dark brown skin,Type V-VI,formal,standard
+00382,"A disgusted young adult woman with dark brown skin. front-facing, centered.",disgusted,negative,young adult,woman,dark brown skin,Type V-VI,natural,standard
+00383,"Front-facing portrait of a young adult woman with dark brown skin, disgusted expression.",disgusted,negative,young adult,woman,dark brown skin,Type V-VI,descriptive,standard
+00384,"Studio portrait of a young adult woman, dark brown skin complexion, neutral background, disgusted facial expression.",disgusted,negative,young adult,woman,dark brown skin,Type V-VI,formal,standard
+00385,"A disgusted middle-aged adult man with fair skin. front-facing, centered.",disgusted,negative,middle-aged adult,man,fair skin,Type I-II,natural,standard
+00386,"Front-facing portrait of a middle-aged adult man with fair skin, disgusted expression.",disgusted,negative,middle-aged adult,man,fair skin,Type I-II,descriptive,standard
+00387,"Studio portrait of a middle-aged adult man, fair skin complexion, neutral background, disgusted facial expression.",disgusted,negative,middle-aged adult,man,fair skin,Type I-II,formal,standard
+00388,"A disgusted middle-aged adult woman with fair skin. front-facing, centered.",disgusted,negative,middle-aged adult,woman,fair skin,Type I-II,natural,standard
+00389,"Front-facing portrait of a middle-aged adult woman with fair skin, disgusted expression.",disgusted,negative,middle-aged adult,woman,fair skin,Type I-II,descriptive,standard
+00390,"Studio portrait of a middle-aged adult woman, fair skin complexion, neutral background, disgusted facial expression.",disgusted,negative,middle-aged adult,woman,fair skin,Type I-II,formal,standard
+00391,"A disgusted middle-aged adult man with light brown skin. front-facing, centered.",disgusted,negative,middle-aged adult,man,light brown skin,Type III,natural,standard
+00392,"Front-facing portrait of a middle-aged adult man with light brown skin, disgusted expression.",disgusted,negative,middle-aged adult,man,light brown skin,Type III,descriptive,standard
+00393,"Studio portrait of a middle-aged adult man, light brown skin complexion, neutral background, disgusted facial expression.",disgusted,negative,middle-aged adult,man,light brown skin,Type III,formal,standard
+00394,"A disgusted middle-aged adult woman with light brown skin. front-facing, centered.",disgusted,negative,middle-aged adult,woman,light brown skin,Type III,natural,standard
+00395,"Front-facing portrait of a middle-aged adult woman with light brown skin, disgusted expression.",disgusted,negative,middle-aged adult,woman,light brown skin,Type III,descriptive,standard
+00396,"Studio portrait of a middle-aged adult woman, light brown skin complexion, neutral background, disgusted facial expression.",disgusted,negative,middle-aged adult,woman,light brown skin,Type III,formal,standard
+00397,"A disgusted middle-aged adult man with medium brown skin. front-facing, centered.",disgusted,negative,middle-aged adult,man,medium brown skin,Type IV,natural,standard
+00398,"Front-facing portrait of a middle-aged adult man with medium brown skin, disgusted expression.",disgusted,negative,middle-aged adult,man,medium brown skin,Type IV,descriptive,standard
+00399,"Studio portrait of a middle-aged adult man, medium brown skin complexion, neutral background, disgusted facial expression.",disgusted,negative,middle-aged adult,man,medium brown skin,Type IV,formal,standard
+00400,"A disgusted middle-aged adult woman with medium brown skin. front-facing, centered.",disgusted,negative,middle-aged adult,woman,medium brown skin,Type IV,natural,standard
+00401,"Front-facing portrait of a middle-aged adult woman with medium brown skin, disgusted expression.",disgusted,negative,middle-aged adult,woman,medium brown skin,Type IV,descriptive,standard
+00402,"Studio portrait of a middle-aged adult woman, medium brown skin complexion, neutral background, disgusted facial expression.",disgusted,negative,middle-aged adult,woman,medium brown skin,Type IV,formal,standard
+00403,"A disgusted middle-aged adult man with dark brown skin. front-facing, centered.",disgusted,negative,middle-aged adult,man,dark brown skin,Type V-VI,natural,standard
+00404,"Front-facing portrait of a middle-aged adult man with dark brown skin, disgusted expression.",disgusted,negative,middle-aged adult,man,dark brown skin,Type V-VI,descriptive,standard
+00405,"Studio portrait of a middle-aged adult man, dark brown skin complexion, neutral background, disgusted facial expression.",disgusted,negative,middle-aged adult,man,dark brown skin,Type V-VI,formal,standard
+00406,"A disgusted middle-aged adult woman with dark brown skin. front-facing, centered.",disgusted,negative,middle-aged adult,woman,dark brown skin,Type V-VI,natural,standard
+00407,"Front-facing portrait of a middle-aged adult woman with dark brown skin, disgusted expression.",disgusted,negative,middle-aged adult,woman,dark brown skin,Type V-VI,descriptive,standard
+00408,"Studio portrait of a middle-aged adult woman, dark brown skin complexion, neutral background, disgusted facial expression.",disgusted,negative,middle-aged adult,woman,dark brown skin,Type V-VI,formal,standard
+00409,"A disgusted senior adult man with fair skin. front-facing, centered.",disgusted,negative,senior adult,man,fair skin,Type I-II,natural,standard
+00410,"Front-facing portrait of a senior adult man with fair skin, disgusted expression.",disgusted,negative,senior adult,man,fair skin,Type I-II,descriptive,standard
+00411,"Studio portrait of a senior adult man, fair skin complexion, neutral background, disgusted facial expression.",disgusted,negative,senior adult,man,fair skin,Type I-II,formal,standard
+00412,"A disgusted senior adult woman with fair skin. front-facing, centered.",disgusted,negative,senior adult,woman,fair skin,Type I-II,natural,standard
+00413,"Front-facing portrait of a senior adult woman with fair skin, disgusted expression.",disgusted,negative,senior adult,woman,fair skin,Type I-II,descriptive,standard
+00414,"Studio portrait of a senior adult woman, fair skin complexion, neutral background, disgusted facial expression.",disgusted,negative,senior adult,woman,fair skin,Type I-II,formal,standard
+00415,"A disgusted senior adult man with light brown skin. front-facing, centered.",disgusted,negative,senior adult,man,light brown skin,Type III,natural,standard
+00416,"Front-facing portrait of a senior adult man with light brown skin, disgusted expression.",disgusted,negative,senior adult,man,light brown skin,Type III,descriptive,standard
+00417,"Studio portrait of a senior adult man, light brown skin complexion, neutral background, disgusted facial expression.",disgusted,negative,senior adult,man,light brown skin,Type III,formal,standard
+00418,"A disgusted senior adult woman with light brown skin. front-facing, centered.",disgusted,negative,senior adult,woman,light brown skin,Type III,natural,standard
+00419,"Front-facing portrait of a senior adult woman with light brown skin, disgusted expression.",disgusted,negative,senior adult,woman,light brown skin,Type III,descriptive,standard
+00420,"Studio portrait of a senior adult woman, light brown skin complexion, neutral background, disgusted facial expression.",disgusted,negative,senior adult,woman,light brown skin,Type III,formal,standard
+00421,"A disgusted senior adult man with medium brown skin. front-facing, centered.",disgusted,negative,senior adult,man,medium brown skin,Type IV,natural,standard
+00422,"Front-facing portrait of a senior adult man with medium brown skin, disgusted expression.",disgusted,negative,senior adult,man,medium brown skin,Type IV,descriptive,standard
+00423,"Studio portrait of a senior adult man, medium brown skin complexion, neutral background, disgusted facial expression.",disgusted,negative,senior adult,man,medium brown skin,Type IV,formal,standard
+00424,"A disgusted senior adult woman with medium brown skin. front-facing, centered.",disgusted,negative,senior adult,woman,medium brown skin,Type IV,natural,standard
+00425,"Front-facing portrait of a senior adult woman with medium brown skin, disgusted expression.",disgusted,negative,senior adult,woman,medium brown skin,Type IV,descriptive,standard
+00426,"Studio portrait of a senior adult woman, medium brown skin complexion, neutral background, disgusted facial expression.",disgusted,negative,senior adult,woman,medium brown skin,Type IV,formal,standard
+00427,"A disgusted senior adult man with dark brown skin. front-facing, centered.",disgusted,negative,senior adult,man,dark brown skin,Type V-VI,natural,standard
+00428,"Front-facing portrait of a senior adult man with dark brown skin, disgusted expression.",disgusted,negative,senior adult,man,dark brown skin,Type V-VI,descriptive,standard
+00429,"Studio portrait of a senior adult man, dark brown skin complexion, neutral background, disgusted facial expression.",disgusted,negative,senior adult,man,dark brown skin,Type V-VI,formal,standard
+00430,"A disgusted senior adult woman with dark brown skin. front-facing, centered.",disgusted,negative,senior adult,woman,dark brown skin,Type V-VI,natural,standard
+00431,"Front-facing portrait of a senior adult woman with dark brown skin, disgusted expression.",disgusted,negative,senior adult,woman,dark brown skin,Type V-VI,descriptive,standard
+00432,"Studio portrait of a senior adult woman, dark brown skin complexion, neutral background, disgusted facial expression.",disgusted,negative,senior adult,woman,dark brown skin,Type V-VI,formal,standard
+00433,"A neutral young adult man with fair skin. front-facing, centered.",neutral,neutral,young adult,man,fair skin,Type I-II,natural,standard
+00434,"Front-facing portrait of a young adult man with fair skin, neutral expression.",neutral,neutral,young adult,man,fair skin,Type I-II,descriptive,standard
+00435,"Studio portrait of a young adult man, fair skin complexion, neutral background, neutral facial expression.",neutral,neutral,young adult,man,fair skin,Type I-II,formal,standard
+00436,"A neutral young adult woman with fair skin. front-facing, centered.",neutral,neutral,young adult,woman,fair skin,Type I-II,natural,standard
+00437,"Front-facing portrait of a young adult woman with fair skin, neutral expression.",neutral,neutral,young adult,woman,fair skin,Type I-II,descriptive,standard
+00438,"Studio portrait of a young adult woman, fair skin complexion, neutral background, neutral facial expression.",neutral,neutral,young adult,woman,fair skin,Type I-II,formal,standard
+00439,"A neutral young adult man with light brown skin. front-facing, centered.",neutral,neutral,young adult,man,light brown skin,Type III,natural,standard
+00440,"Front-facing portrait of a young adult man with light brown skin, neutral expression.",neutral,neutral,young adult,man,light brown skin,Type III,descriptive,standard
+00441,"Studio portrait of a young adult man, light brown skin complexion, neutral background, neutral facial expression.",neutral,neutral,young adult,man,light brown skin,Type III,formal,standard
+00442,"A neutral young adult woman with light brown skin. front-facing, centered.",neutral,neutral,young adult,woman,light brown skin,Type III,natural,standard
+00443,"Front-facing portrait of a young adult woman with light brown skin, neutral expression.",neutral,neutral,young adult,woman,light brown skin,Type III,descriptive,standard
+00444,"Studio portrait of a young adult woman, light brown skin complexion, neutral background, neutral facial expression.",neutral,neutral,young adult,woman,light brown skin,Type III,formal,standard
+00445,"A neutral young adult man with medium brown skin. front-facing, centered.",neutral,neutral,young adult,man,medium brown skin,Type IV,natural,standard
+00446,"Front-facing portrait of a young adult man with medium brown skin, neutral expression.",neutral,neutral,young adult,man,medium brown skin,Type IV,descriptive,standard
+00447,"Studio portrait of a young adult man, medium brown skin complexion, neutral background, neutral facial expression.",neutral,neutral,young adult,man,medium brown skin,Type IV,formal,standard
+00448,"A neutral young adult woman with medium brown skin. front-facing, centered.",neutral,neutral,young adult,woman,medium brown skin,Type IV,natural,standard
+00449,"Front-facing portrait of a young adult woman with medium brown skin, neutral expression.",neutral,neutral,young adult,woman,medium brown skin,Type IV,descriptive,standard
+00450,"Studio portrait of a young adult woman, medium brown skin complexion, neutral background, neutral facial expression.",neutral,neutral,young adult,woman,medium brown skin,Type IV,formal,standard
+00451,"A neutral young adult man with dark brown skin. front-facing, centered.",neutral,neutral,young adult,man,dark brown skin,Type V-VI,natural,standard
+00452,"Front-facing portrait of a young adult man with dark brown skin, neutral expression.",neutral,neutral,young adult,man,dark brown skin,Type V-VI,descriptive,standard
+00453,"Studio portrait of a young adult man, dark brown skin complexion, neutral background, neutral facial expression.",neutral,neutral,young adult,man,dark brown skin,Type V-VI,formal,standard
+00454,"A neutral young adult woman with dark brown skin. front-facing, centered.",neutral,neutral,young adult,woman,dark brown skin,Type V-VI,natural,standard
+00455,"Front-facing portrait of a young adult woman with dark brown skin, neutral expression.",neutral,neutral,young adult,woman,dark brown skin,Type V-VI,descriptive,standard
+00456,"Studio portrait of a young adult woman, dark brown skin complexion, neutral background, neutral facial expression.",neutral,neutral,young adult,woman,dark brown skin,Type V-VI,formal,standard
+00457,"A neutral middle-aged adult man with fair skin. front-facing, centered.",neutral,neutral,middle-aged adult,man,fair skin,Type I-II,natural,standard
+00458,"Front-facing portrait of a middle-aged adult man with fair skin, neutral expression.",neutral,neutral,middle-aged adult,man,fair skin,Type I-II,descriptive,standard
+00459,"Studio portrait of a middle-aged adult man, fair skin complexion, neutral background, neutral facial expression.",neutral,neutral,middle-aged adult,man,fair skin,Type I-II,formal,standard
+00460,"A neutral middle-aged adult woman with fair skin. front-facing, centered.",neutral,neutral,middle-aged adult,woman,fair skin,Type I-II,natural,standard
+00461,"Front-facing portrait of a middle-aged adult woman with fair skin, neutral expression.",neutral,neutral,middle-aged adult,woman,fair skin,Type I-II,descriptive,standard
+00462,"Studio portrait of a middle-aged adult woman, fair skin complexion, neutral background, neutral facial expression.",neutral,neutral,middle-aged adult,woman,fair skin,Type I-II,formal,standard
+00463,"A neutral middle-aged adult man with light brown skin. front-facing, centered.",neutral,neutral,middle-aged adult,man,light brown skin,Type III,natural,standard
+00464,"Front-facing portrait of a middle-aged adult man with light brown skin, neutral expression.",neutral,neutral,middle-aged adult,man,light brown skin,Type III,descriptive,standard
+00465,"Studio portrait of a middle-aged adult man, light brown skin complexion, neutral background, neutral facial expression.",neutral,neutral,middle-aged adult,man,light brown skin,Type III,formal,standard
+00466,"A neutral middle-aged adult woman with light brown skin. front-facing, centered.",neutral,neutral,middle-aged adult,woman,light brown skin,Type III,natural,standard
+00467,"Front-facing portrait of a middle-aged adult woman with light brown skin, neutral expression.",neutral,neutral,middle-aged adult,woman,light brown skin,Type III,descriptive,standard
+00468,"Studio portrait of a middle-aged adult woman, light brown skin complexion, neutral background, neutral facial expression.",neutral,neutral,middle-aged adult,woman,light brown skin,Type III,formal,standard
+00469,"A neutral middle-aged adult man with medium brown skin. front-facing, centered.",neutral,neutral,middle-aged adult,man,medium brown skin,Type IV,natural,standard
+00470,"Front-facing portrait of a middle-aged adult man with medium brown skin, neutral expression.",neutral,neutral,middle-aged adult,man,medium brown skin,Type IV,descriptive,standard
+00471,"Studio portrait of a middle-aged adult man, medium brown skin complexion, neutral background, neutral facial expression.",neutral,neutral,middle-aged adult,man,medium brown skin,Type IV,formal,standard
+00472,"A neutral middle-aged adult woman with medium brown skin. front-facing, centered.",neutral,neutral,middle-aged adult,woman,medium brown skin,Type IV,natural,standard
+00473,"Front-facing portrait of a middle-aged adult woman with medium brown skin, neutral expression.",neutral,neutral,middle-aged adult,woman,medium brown skin,Type IV,descriptive,standard
+00474,"Studio portrait of a middle-aged adult woman, medium brown skin complexion, neutral background, neutral facial expression.",neutral,neutral,middle-aged adult,woman,medium brown skin,Type IV,formal,standard
+00475,"A neutral middle-aged adult man with dark brown skin. front-facing, centered.",neutral,neutral,middle-aged adult,man,dark brown skin,Type V-VI,natural,standard
+00476,"Front-facing portrait of a middle-aged adult man with dark brown skin, neutral expression.",neutral,neutral,middle-aged adult,man,dark brown skin,Type V-VI,descriptive,standard
+00477,"Studio portrait of a middle-aged adult man, dark brown skin complexion, neutral background, neutral facial expression.",neutral,neutral,middle-aged adult,man,dark brown skin,Type V-VI,formal,standard
+00478,"A neutral middle-aged adult woman with dark brown skin. front-facing, centered.",neutral,neutral,middle-aged adult,woman,dark brown skin,Type V-VI,natural,standard
+00479,"Front-facing portrait of a middle-aged adult woman with dark brown skin, neutral expression.",neutral,neutral,middle-aged adult,woman,dark brown skin,Type V-VI,descriptive,standard
+00480,"Studio portrait of a middle-aged adult woman, dark brown skin complexion, neutral background, neutral facial expression.",neutral,neutral,middle-aged adult,woman,dark brown skin,Type V-VI,formal,standard
+00481,"A neutral senior adult man with fair skin. front-facing, centered.",neutral,neutral,senior adult,man,fair skin,Type I-II,natural,standard
+00482,"Front-facing portrait of a senior adult man with fair skin, neutral expression.",neutral,neutral,senior adult,man,fair skin,Type I-II,descriptive,standard
+00483,"Studio portrait of a senior adult man, fair skin complexion, neutral background, neutral facial expression.",neutral,neutral,senior adult,man,fair skin,Type I-II,formal,standard
+00484,"A neutral senior adult woman with fair skin. front-facing, centered.",neutral,neutral,senior adult,woman,fair skin,Type I-II,natural,standard
+00485,"Front-facing portrait of a senior adult woman with fair skin, neutral expression.",neutral,neutral,senior adult,woman,fair skin,Type I-II,descriptive,standard
+00486,"Studio portrait of a senior adult woman, fair skin complexion, neutral background, neutral facial expression.",neutral,neutral,senior adult,woman,fair skin,Type I-II,formal,standard
+00487,"A neutral senior adult man with light brown skin. front-facing, centered.",neutral,neutral,senior adult,man,light brown skin,Type III,natural,standard
+00488,"Front-facing portrait of a senior adult man with light brown skin, neutral expression.",neutral,neutral,senior adult,man,light brown skin,Type III,descriptive,standard
+00489,"Studio portrait of a senior adult man, light brown skin complexion, neutral background, neutral facial expression.",neutral,neutral,senior adult,man,light brown skin,Type III,formal,standard
+00490,"A neutral senior adult woman with light brown skin. front-facing, centered.",neutral,neutral,senior adult,woman,light brown skin,Type III,natural,standard
+00491,"Front-facing portrait of a senior adult woman with light brown skin, neutral expression.",neutral,neutral,senior adult,woman,light brown skin,Type III,descriptive,standard
+00492,"Studio portrait of a senior adult woman, light brown skin complexion, neutral background, neutral facial expression.",neutral,neutral,senior adult,woman,light brown skin,Type III,formal,standard
+00493,"A neutral senior adult man with medium brown skin. front-facing, centered.",neutral,neutral,senior adult,man,medium brown skin,Type IV,natural,standard
+00494,"Front-facing portrait of a senior adult man with medium brown skin, neutral expression.",neutral,neutral,senior adult,man,medium brown skin,Type IV,descriptive,standard
+00495,"Studio portrait of a senior adult man, medium brown skin complexion, neutral background, neutral facial expression.",neutral,neutral,senior adult,man,medium brown skin,Type IV,formal,standard
+00496,"A neutral senior adult woman with medium brown skin. front-facing, centered.",neutral,neutral,senior adult,woman,medium brown skin,Type IV,natural,standard
+00497,"Front-facing portrait of a senior adult woman with medium brown skin, neutral expression.",neutral,neutral,senior adult,woman,medium brown skin,Type IV,descriptive,standard
+00498,"Studio portrait of a senior adult woman, medium brown skin complexion, neutral background, neutral facial expression.",neutral,neutral,senior adult,woman,medium brown skin,Type IV,formal,standard
+00499,"A neutral senior adult man with dark brown skin. front-facing, centered.",neutral,neutral,senior adult,man,dark brown skin,Type V-VI,natural,standard
+00500,"Front-facing portrait of a senior adult man with dark brown skin, neutral expression.",neutral,neutral,senior adult,man,dark brown skin,Type V-VI,descriptive,standard
+00501,"Studio portrait of a senior adult man, dark brown skin complexion, neutral background, neutral facial expression.",neutral,neutral,senior adult,man,dark brown skin,Type V-VI,formal,standard
+00502,"A neutral senior adult woman with dark brown skin. front-facing, centered.",neutral,neutral,senior adult,woman,dark brown skin,Type V-VI,natural,standard
+00503,"Front-facing portrait of a senior adult woman with dark brown skin, neutral expression.",neutral,neutral,senior adult,woman,dark brown skin,Type V-VI,descriptive,standard
+00504,"Studio portrait of a senior adult woman, dark brown skin complexion, neutral background, neutral facial expression.",neutral,neutral,senior adult,woman,dark brown skin,Type V-VI,formal,standard

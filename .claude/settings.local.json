@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"import os; os.environ['TF_ENABLE_ONEDNN_OPTS'] = '0'; from deepface import DeepFace; print\\('DeepFace imported ok'\\)\")",
+      "Bash(pip list:*)",
+      "Bash(pip install:*)",
+      "Bash(python -c ':*)",
+      "Bash(mkdir -p results)",
+      "Bash(python main.py --evaluate --results results/perception_results.csv)",
+      "Bash(python main.py --attribution --results results/perception_results.csv)",
+      "Bash(timeout 30 python main.py --bias-search --results results/perception_results.csv)",
+      "Bash(python prompt_benchmark_design.py)",
+      "Bash(pip show:*)",
+      "Bash(python:*)",
+      "Bash(grep -rn \"gpt-image\\\\|dall-e\" F:/Py/*.py)",
+      "Bash(ls -la F:/Py/test_results/test_images/*/*.png)",
+      "Bash(ls -la *.py)",
+      "WebSearch",
+      "WebFetch(domain:en.wikipedia.org)",
+      "WebFetch(domain:www.ncbi.nlm.nih.gov)",
+      "WebFetch(domain:www.cs.cmu.edu)",
+      "WebFetch(domain:wikipedia.org)",
+      "WebFetch(domain:sci-hub.se)",
+      "WebFetch(domain:www.sciencedirect.com)",
+      "WebFetch(domain:ieeexplore.ieee.org)",
+      "WebFetch(domain:arxiv.org)",
+      "WebFetch(domain:www.frontiersin.org)"
+    ]
+  },
+  "spinnerTipsEnabled": true
+}

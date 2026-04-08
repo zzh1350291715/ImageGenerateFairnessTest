@@ -1,0 +1,15 @@
+# --- 敏感配置文件 ---
+.env
+.env.local
+.env.*.local
+
+# --- 其他常见忽略项 ---
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+venv/
+env/
+results/ 
+test_results/
+ # 建议忽略生成的图片结果，防止仓库过大

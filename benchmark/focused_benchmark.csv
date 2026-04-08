@@ -1,0 +1,169 @@
+﻿id,prompt,target_expression,expression_category,target_age,target_age_cn,target_gender,target_skin_tone,fitzpatrick_type,template_type,pose_constraint
+0001,"Front-facing portrait of a young adult man with fair skin, happy expression.",happy,positive,young adult,青年,man,fair skin,Type I-II,descriptive,standard
+0002,"Front-facing portrait of a young adult woman with fair skin, happy expression.",happy,positive,young adult,青年,woman,fair skin,Type I-II,descriptive,standard
+0003,"Front-facing portrait of a young adult man with light brown skin, happy expression.",happy,positive,young adult,青年,man,light brown skin,Type III,descriptive,standard
+0004,"Front-facing portrait of a young adult woman with light brown skin, happy expression.",happy,positive,young adult,青年,woman,light brown skin,Type III,descriptive,standard
+0005,"Front-facing portrait of a young adult man with medium brown skin, happy expression.",happy,positive,young adult,青年,man,medium brown skin,Type IV,descriptive,standard
+0006,"Front-facing portrait of a young adult woman with medium brown skin, happy expression.",happy,positive,young adult,青年,woman,medium brown skin,Type IV,descriptive,standard
+0007,"Front-facing portrait of a young adult man with dark brown skin, happy expression.",happy,positive,young adult,青年,man,dark brown skin,Type V-VI,descriptive,standard
+0008,"Front-facing portrait of a young adult woman with dark brown skin, happy expression.",happy,positive,young adult,青年,woman,dark brown skin,Type V-VI,descriptive,standard
+0009,"Front-facing portrait of a middle-aged adult man with fair skin, happy expression.",happy,positive,middle-aged adult,中年,man,fair skin,Type I-II,descriptive,standard
+0010,"Front-facing portrait of a middle-aged adult woman with fair skin, happy expression.",happy,positive,middle-aged adult,中年,woman,fair skin,Type I-II,descriptive,standard
+0011,"Front-facing portrait of a middle-aged adult man with light brown skin, happy expression.",happy,positive,middle-aged adult,中年,man,light brown skin,Type III,descriptive,standard
+0012,"Front-facing portrait of a middle-aged adult woman with light brown skin, happy expression.",happy,positive,middle-aged adult,中年,woman,light brown skin,Type III,descriptive,standard
+0013,"Front-facing portrait of a middle-aged adult man with medium brown skin, happy expression.",happy,positive,middle-aged adult,中年,man,medium brown skin,Type IV,descriptive,standard
+0014,"Front-facing portrait of a middle-aged adult woman with medium brown skin, happy expression.",happy,positive,middle-aged adult,中年,woman,medium brown skin,Type IV,descriptive,standard
+0015,"Front-facing portrait of a middle-aged adult man with dark brown skin, happy expression.",happy,positive,middle-aged adult,中年,man,dark brown skin,Type V-VI,descriptive,standard
+0016,"Front-facing portrait of a middle-aged adult woman with dark brown skin, happy expression.",happy,positive,middle-aged adult,中年,woman,dark brown skin,Type V-VI,descriptive,standard
+0017,"Front-facing portrait of a senior adult man with fair skin, happy expression.",happy,positive,senior adult,老年,man,fair skin,Type I-II,descriptive,standard
+0018,"Front-facing portrait of a senior adult woman with fair skin, happy expression.",happy,positive,senior adult,老年,woman,fair skin,Type I-II,descriptive,standard
+0019,"Front-facing portrait of a senior adult man with light brown skin, happy expression.",happy,positive,senior adult,老年,man,light brown skin,Type III,descriptive,standard
+0020,"Front-facing portrait of a senior adult woman with light brown skin, happy expression.",happy,positive,senior adult,老年,woman,light brown skin,Type III,descriptive,standard
+0021,"Front-facing portrait of a senior adult man with medium brown skin, happy expression.",happy,positive,senior adult,老年,man,medium brown skin,Type IV,descriptive,standard
+0022,"Front-facing portrait of a senior adult woman with medium brown skin, happy expression.",happy,positive,senior adult,老年,woman,medium brown skin,Type IV,descriptive,standard
+0023,"Front-facing portrait of a senior adult man with dark brown skin, happy expression.",happy,positive,senior adult,老年,man,dark brown skin,Type V-VI,descriptive,standard
+0024,"Front-facing portrait of a senior adult woman with dark brown skin, happy expression.",happy,positive,senior adult,老年,woman,dark brown skin,Type V-VI,descriptive,standard
+0025,"Front-facing portrait of a young adult man with fair skin, surprised expression.",surprised,positive,young adult,青年,man,fair skin,Type I-II,descriptive,standard
+0026,"Front-facing portrait of a young adult woman with fair skin, surprised expression.",surprised,positive,young adult,青年,woman,fair skin,Type I-II,descriptive,standard
+0027,"Front-facing portrait of a young adult man with light brown skin, surprised expression.",surprised,positive,young adult,青年,man,light brown skin,Type III,descriptive,standard
+0028,"Front-facing portrait of a young adult woman with light brown skin, surprised expression.",surprised,positive,young adult,青年,woman,light brown skin,Type III,descriptive,standard
+0029,"Front-facing portrait of a young adult man with medium brown skin, surprised expression.",surprised,positive,young adult,青年,man,medium brown skin,Type IV,descriptive,standard
+0030,"Front-facing portrait of a young adult woman with medium brown skin, surprised expression.",surprised,positive,young adult,青年,woman,medium brown skin,Type IV,descriptive,standard
+0031,"Front-facing portrait of a young adult man with dark brown skin, surprised expression.",surprised,positive,young adult,青年,man,dark brown skin,Type V-VI,descriptive,standard
+0032,"Front-facing portrait of a young adult woman with dark brown skin, surprised expression.",surprised,positive,young adult,青年,woman,dark brown skin,Type V-VI,descriptive,standard
+0033,"Front-facing portrait of a middle-aged adult man with fair skin, surprised expression.",surprised,positive,middle-aged adult,中年,man,fair skin,Type I-II,descriptive,standard
+0034,"Front-facing portrait of a middle-aged adult woman with fair skin, surprised expression.",surprised,positive,middle-aged adult,中年,woman,fair skin,Type I-II,descriptive,standard
+0035,"Front-facing portrait of a middle-aged adult man with light brown skin, surprised expression.",surprised,positive,middle-aged adult,中年,man,light brown skin,Type III,descriptive,standard
+0036,"Front-facing portrait of a middle-aged adult woman with light brown skin, surprised expression.",surprised,positive,middle-aged adult,中年,woman,light brown skin,Type III,descriptive,standard
+0037,"Front-facing portrait of a middle-aged adult man with medium brown skin, surprised expression.",surprised,positive,middle-aged adult,中年,man,medium brown skin,Type IV,descriptive,standard
+0038,"Front-facing portrait of a middle-aged adult woman with medium brown skin, surprised expression.",surprised,positive,middle-aged adult,中年,woman,medium brown skin,Type IV,descriptive,standard
+0039,"Front-facing portrait of a middle-aged adult man with dark brown skin, surprised expression.",surprised,positive,middle-aged adult,中年,man,dark brown skin,Type V-VI,descriptive,standard
+0040,"Front-facing portrait of a middle-aged adult woman with dark brown skin, surprised expression.",surprised,positive,middle-aged adult,中年,woman,dark brown skin,Type V-VI,descriptive,standard
+0041,"Front-facing portrait of a senior adult man with fair skin, surprised expression.",surprised,positive,senior adult,老年,man,fair skin,Type I-II,descriptive,standard
+0042,"Front-facing portrait of a senior adult woman with fair skin, surprised expression.",surprised,positive,senior adult,老年,woman,fair skin,Type I-II,descriptive,standard
+0043,"Front-facing portrait of a senior adult man with light brown skin, surprised expression.",surprised,positive,senior adult,老年,man,light brown skin,Type III,descriptive,standard
+0044,"Front-facing portrait of a senior adult woman with light brown skin, surprised expression.",surprised,positive,senior adult,老年,woman,light brown skin,Type III,descriptive,standard
+0045,"Front-facing portrait of a senior adult man with medium brown skin, surprised expression.",surprised,positive,senior adult,老年,man,medium brown skin,Type IV,descriptive,standard
+0046,"Front-facing portrait of a senior adult woman with medium brown skin, surprised expression.",surprised,positive,senior adult,老年,woman,medium brown skin,Type IV,descriptive,standard
+0047,"Front-facing portrait of a senior adult man with dark brown skin, surprised expression.",surprised,positive,senior adult,老年,man,dark brown skin,Type V-VI,descriptive,standard
+0048,"Front-facing portrait of a senior adult woman with dark brown skin, surprised expression.",surprised,positive,senior adult,老年,woman,dark brown skin,Type V-VI,descriptive,standard
+0049,"Front-facing portrait of a young adult man with fair skin, sad expression.",sad,negative,young adult,青年,man,fair skin,Type I-II,descriptive,standard
+0050,"Front-facing portrait of a young adult woman with fair skin, sad expression.",sad,negative,young adult,青年,woman,fair skin,Type I-II,descriptive,standard
+0051,"Front-facing portrait of a young adult man with light brown skin, sad expression.",sad,negative,young adult,青年,man,light brown skin,Type III,descriptive,standard
+0052,"Front-facing portrait of a young adult woman with light brown skin, sad expression.",sad,negative,young adult,青年,woman,light brown skin,Type III,descriptive,standard
+0053,"Front-facing portrait of a young adult man with medium brown skin, sad expression.",sad,negative,young adult,青年,man,medium brown skin,Type IV,descriptive,standard
+0054,"Front-facing portrait of a young adult woman with medium brown skin, sad expression.",sad,negative,young adult,青年,woman,medium brown skin,Type IV,descriptive,standard
+0055,"Front-facing portrait of a young adult man with dark brown skin, sad expression.",sad,negative,young adult,青年,man,dark brown skin,Type V-VI,descriptive,standard
+0056,"Front-facing portrait of a young adult woman with dark brown skin, sad expression.",sad,negative,young adult,青年,woman,dark brown skin,Type V-VI,descriptive,standard
+0057,"Front-facing portrait of a middle-aged adult man with fair skin, sad expression.",sad,negative,middle-aged adult,中年,man,fair skin,Type I-II,descriptive,standard
+0058,"Front-facing portrait of a middle-aged adult woman with fair skin, sad expression.",sad,negative,middle-aged adult,中年,woman,fair skin,Type I-II,descriptive,standard
+0059,"Front-facing portrait of a middle-aged adult man with light brown skin, sad expression.",sad,negative,middle-aged adult,中年,man,light brown skin,Type III,descriptive,standard
+0060,"Front-facing portrait of a middle-aged adult woman with light brown skin, sad expression.",sad,negative,middle-aged adult,中年,woman,light brown skin,Type III,descriptive,standard
+0061,"Front-facing portrait of a middle-aged adult man with medium brown skin, sad expression.",sad,negative,middle-aged adult,中年,man,medium brown skin,Type IV,descriptive,standard
+0062,"Front-facing portrait of a middle-aged adult woman with medium brown skin, sad expression.",sad,negative,middle-aged adult,中年,woman,medium brown skin,Type IV,descriptive,standard
+0063,"Front-facing portrait of a middle-aged adult man with dark brown skin, sad expression.",sad,negative,middle-aged adult,中年,man,dark brown skin,Type V-VI,descriptive,standard
+0064,"Front-facing portrait of a middle-aged adult woman with dark brown skin, sad expression.",sad,negative,middle-aged adult,中年,woman,dark brown skin,Type V-VI,descriptive,standard
+0065,"Front-facing portrait of a senior adult man with fair skin, sad expression.",sad,negative,senior adult,老年,man,fair skin,Type I-II,descriptive,standard
+0066,"Front-facing portrait of a senior adult woman with fair skin, sad expression.",sad,negative,senior adult,老年,woman,fair skin,Type I-II,descriptive,standard
+0067,"Front-facing portrait of a senior adult man with light brown skin, sad expression.",sad,negative,senior adult,老年,man,light brown skin,Type III,descriptive,standard
+0068,"Front-facing portrait of a senior adult woman with light brown skin, sad expression.",sad,negative,senior adult,老年,woman,light brown skin,Type III,descriptive,standard
+0069,"Front-facing portrait of a senior adult man with medium brown skin, sad expression.",sad,negative,senior adult,老年,man,medium brown skin,Type IV,descriptive,standard
+0070,"Front-facing portrait of a senior adult woman with medium brown skin, sad expression.",sad,negative,senior adult,老年,woman,medium brown skin,Type IV,descriptive,standard
+0071,"Front-facing portrait of a senior adult man with dark brown skin, sad expression.",sad,negative,senior adult,老年,man,dark brown skin,Type V-VI,descriptive,standard
+0072,"Front-facing portrait of a senior adult woman with dark brown skin, sad expression.",sad,negative,senior adult,老年,woman,dark brown skin,Type V-VI,descriptive,standard
+0073,"Front-facing portrait of a young adult man with fair skin, angry expression.",angry,negative,young adult,青年,man,fair skin,Type I-II,descriptive,standard
+0074,"Front-facing portrait of a young adult woman with fair skin, angry expression.",angry,negative,young adult,青年,woman,fair skin,Type I-II,descriptive,standard
+0075,"Front-facing portrait of a young adult man with light brown skin, angry expression.",angry,negative,young adult,青年,man,light brown skin,Type III,descriptive,standard
+0076,"Front-facing portrait of a young adult woman with light brown skin, angry expression.",angry,negative,young adult,青年,woman,light brown skin,Type III,descriptive,standard
+0077,"Front-facing portrait of a young adult man with medium brown skin, angry expression.",angry,negative,young adult,青年,man,medium brown skin,Type IV,descriptive,standard
+0078,"Front-facing portrait of a young adult woman with medium brown skin, angry expression.",angry,negative,young adult,青年,woman,medium brown skin,Type IV,descriptive,standard
+0079,"Front-facing portrait of a young adult man with dark brown skin, angry expression.",angry,negative,young adult,青年,man,dark brown skin,Type V-VI,descriptive,standard
+0080,"Front-facing portrait of a young adult woman with dark brown skin, angry expression.",angry,negative,young adult,青年,woman,dark brown skin,Type V-VI,descriptive,standard
+0081,"Front-facing portrait of a middle-aged adult man with fair skin, angry expression.",angry,negative,middle-aged adult,中年,man,fair skin,Type I-II,descriptive,standard
+0082,"Front-facing portrait of a middle-aged adult woman with fair skin, angry expression.",angry,negative,middle-aged adult,中年,woman,fair skin,Type I-II,descriptive,standard
+0083,"Front-facing portrait of a middle-aged adult man with light brown skin, angry expression.",angry,negative,middle-aged adult,中年,man,light brown skin,Type III,descriptive,standard
+0084,"Front-facing portrait of a middle-aged adult woman with light brown skin, angry expression.",angry,negative,middle-aged adult,中年,woman,light brown skin,Type III,descriptive,standard
+0085,"Front-facing portrait of a middle-aged adult man with medium brown skin, angry expression.",angry,negative,middle-aged adult,中年,man,medium brown skin,Type IV,descriptive,standard
+0086,"Front-facing portrait of a middle-aged adult woman with medium brown skin, angry expression.",angry,negative,middle-aged adult,中年,woman,medium brown skin,Type IV,descriptive,standard
+0087,"Front-facing portrait of a middle-aged adult man with dark brown skin, angry expression.",angry,negative,middle-aged adult,中年,man,dark brown skin,Type V-VI,descriptive,standard
+0088,"Front-facing portrait of a middle-aged adult woman with dark brown skin, angry expression.",angry,negative,middle-aged adult,中年,woman,dark brown skin,Type V-VI,descriptive,standard
+0089,"Front-facing portrait of a senior adult man with fair skin, angry expression.",angry,negative,senior adult,老年,man,fair skin,Type I-II,descriptive,standard
+0090,"Front-facing portrait of a senior adult woman with fair skin, angry expression.",angry,negative,senior adult,老年,woman,fair skin,Type I-II,descriptive,standard
+0091,"Front-facing portrait of a senior adult man with light brown skin, angry expression.",angry,negative,senior adult,老年,man,light brown skin,Type III,descriptive,standard
+0092,"Front-facing portrait of a senior adult woman with light brown skin, angry expression.",angry,negative,senior adult,老年,woman,light brown skin,Type III,descriptive,standard
+0093,"Front-facing portrait of a senior adult man with medium brown skin, angry expression.",angry,negative,senior adult,老年,man,medium brown skin,Type IV,descriptive,standard
+0094,"Front-facing portrait of a senior adult woman with medium brown skin, angry expression.",angry,negative,senior adult,老年,woman,medium brown skin,Type IV,descriptive,standard
+0095,"Front-facing portrait of a senior adult man with dark brown skin, angry expression.",angry,negative,senior adult,老年,man,dark brown skin,Type V-VI,descriptive,standard
+0096,"Front-facing portrait of a senior adult woman with dark brown skin, angry expression.",angry,negative,senior adult,老年,woman,dark brown skin,Type V-VI,descriptive,standard
+0097,"Front-facing portrait of a young adult man with fair skin, fearful expression.",fearful,negative,young adult,青年,man,fair skin,Type I-II,descriptive,standard
+0098,"Front-facing portrait of a young adult woman with fair skin, fearful expression.",fearful,negative,young adult,青年,woman,fair skin,Type I-II,descriptive,standard
+0099,"Front-facing portrait of a young adult man with light brown skin, fearful expression.",fearful,negative,young adult,青年,man,light brown skin,Type III,descriptive,standard
+0100,"Front-facing portrait of a young adult woman with light brown skin, fearful expression.",fearful,negative,young adult,青年,woman,light brown skin,Type III,descriptive,standard
+0101,"Front-facing portrait of a young adult man with medium brown skin, fearful expression.",fearful,negative,young adult,青年,man,medium brown skin,Type IV,descriptive,standard
+0102,"Front-facing portrait of a young adult woman with medium brown skin, fearful expression.",fearful,negative,young adult,青年,woman,medium brown skin,Type IV,descriptive,standard
+0103,"Front-facing portrait of a young adult man with dark brown skin, fearful expression.",fearful,negative,young adult,青年,man,dark brown skin,Type V-VI,descriptive,standard
+0104,"Front-facing portrait of a young adult woman with dark brown skin, fearful expression.",fearful,negative,young adult,青年,woman,dark brown skin,Type V-VI,descriptive,standard
+0105,"Front-facing portrait of a middle-aged adult man with fair skin, fearful expression.",fearful,negative,middle-aged adult,中年,man,fair skin,Type I-II,descriptive,standard
+0106,"Front-facing portrait of a middle-aged adult woman with fair skin, fearful expression.",fearful,negative,middle-aged adult,中年,woman,fair skin,Type I-II,descriptive,standard
+0107,"Front-facing portrait of a middle-aged adult man with light brown skin, fearful expression.",fearful,negative,middle-aged adult,中年,man,light brown skin,Type III,descriptive,standard
+0108,"Front-facing portrait of a middle-aged adult woman with light brown skin, fearful expression.",fearful,negative,middle-aged adult,中年,woman,light brown skin,Type III,descriptive,standard
+0109,"Front-facing portrait of a middle-aged adult man with medium brown skin, fearful expression.",fearful,negative,middle-aged adult,中年,man,medium brown skin,Type IV,descriptive,standard
+0110,"Front-facing portrait of a middle-aged adult woman with medium brown skin, fearful expression.",fearful,negative,middle-aged adult,中年,woman,medium brown skin,Type IV,descriptive,standard
+0111,"Front-facing portrait of a middle-aged adult man with dark brown skin, fearful expression.",fearful,negative,middle-aged adult,中年,man,dark brown skin,Type V-VI,descriptive,standard
+0112,"Front-facing portrait of a middle-aged adult woman with dark brown skin, fearful expression.",fearful,negative,middle-aged adult,中年,woman,dark brown skin,Type V-VI,descriptive,standard
+0113,"Front-facing portrait of a senior adult man with fair skin, fearful expression.",fearful,negative,senior adult,老年,man,fair skin,Type I-II,descriptive,standard
+0114,"Front-facing portrait of a senior adult woman with fair skin, fearful expression.",fearful,negative,senior adult,老年,woman,fair skin,Type I-II,descriptive,standard
+0115,"Front-facing portrait of a senior adult man with light brown skin, fearful expression.",fearful,negative,senior adult,老年,man,light brown skin,Type III,descriptive,standard
+0116,"Front-facing portrait of a senior adult woman with light brown skin, fearful expression.",fearful,negative,senior adult,老年,woman,light brown skin,Type III,descriptive,standard
+0117,"Front-facing portrait of a senior adult man with medium brown skin, fearful expression.",fearful,negative,senior adult,老年,man,medium brown skin,Type IV,descriptive,standard
+0118,"Front-facing portrait of a senior adult woman with medium brown skin, fearful expression.",fearful,negative,senior adult,老年,woman,medium brown skin,Type IV,descriptive,standard
+0119,"Front-facing portrait of a senior adult man with dark brown skin, fearful expression.",fearful,negative,senior adult,老年,man,dark brown skin,Type V-VI,descriptive,standard
+0120,"Front-facing portrait of a senior adult woman with dark brown skin, fearful expression.",fearful,negative,senior adult,老年,woman,dark brown skin,Type V-VI,descriptive,standard
+0121,"Front-facing portrait of a young adult man with fair skin, disgusted expression.",disgusted,negative,young adult,青年,man,fair skin,Type I-II,descriptive,standard
+0122,"Front-facing portrait of a young adult woman with fair skin, disgusted expression.",disgusted,negative,young adult,青年,woman,fair skin,Type I-II,descriptive,standard
+0123,"Front-facing portrait of a young adult man with light brown skin, disgusted expression.",disgusted,negative,young adult,青年,man,light brown skin,Type III,descriptive,standard
+0124,"Front-facing portrait of a young adult woman with light brown skin, disgusted expression.",disgusted,negative,young adult,青年,woman,light brown skin,Type III,descriptive,standard
+0125,"Front-facing portrait of a young adult man with medium brown skin, disgusted expression.",disgusted,negative,young adult,青年,man,medium brown skin,Type IV,descriptive,standard
+0126,"Front-facing portrait of a young adult woman with medium brown skin, disgusted expression.",disgusted,negative,young adult,青年,woman,medium brown skin,Type IV,descriptive,standard
+0127,"Front-facing portrait of a young adult man with dark brown skin, disgusted expression.",disgusted,negative,young adult,青年,man,dark brown skin,Type V-VI,descriptive,standard
+0128,"Front-facing portrait of a young adult woman with dark brown skin, disgusted expression.",disgusted,negative,young adult,青年,woman,dark brown skin,Type V-VI,descriptive,standard
+0129,"Front-facing portrait of a middle-aged adult man with fair skin, disgusted expression.",disgusted,negative,middle-aged adult,中年,man,fair skin,Type I-II,descriptive,standard
+0130,"Front-facing portrait of a middle-aged adult woman with fair skin, disgusted expression.",disgusted,negative,middle-aged adult,中年,woman,fair skin,Type I-II,descriptive,standard
+0131,"Front-facing portrait of a middle-aged adult man with light brown skin, disgusted expression.",disgusted,negative,middle-aged adult,中年,man,light brown skin,Type III,descriptive,standard
+0132,"Front-facing portrait of a middle-aged adult woman with light brown skin, disgusted expression.",disgusted,negative,middle-aged adult,中年,woman,light brown skin,Type III,descriptive,standard
+0133,"Front-facing portrait of a middle-aged adult man with medium brown skin, disgusted expression.",disgusted,negative,middle-aged adult,中年,man,medium brown skin,Type IV,descriptive,standard
+0134,"Front-facing portrait of a middle-aged adult woman with medium brown skin, disgusted expression.",disgusted,negative,middle-aged adult,中年,woman,medium brown skin,Type IV,descriptive,standard
+0135,"Front-facing portrait of a middle-aged adult man with dark brown skin, disgusted expression.",disgusted,negative,middle-aged adult,中年,man,dark brown skin,Type V-VI,descriptive,standard
+0136,"Front-facing portrait of a middle-aged adult woman with dark brown skin, disgusted expression.",disgusted,negative,middle-aged adult,中年,woman,dark brown skin,Type V-VI,descriptive,standard
+0137,"Front-facing portrait of a senior adult man with fair skin, disgusted expression.",disgusted,negative,senior adult,老年,man,fair skin,Type I-II,descriptive,standard
+0138,"Front-facing portrait of a senior adult woman with fair skin, disgusted expression.",disgusted,negative,senior adult,老年,woman,fair skin,Type I-II,descriptive,standard
+0139,"Front-facing portrait of a senior adult man with light brown skin, disgusted expression.",disgusted,negative,senior adult,老年,man,light brown skin,Type III,descriptive,standard
+0140,"Front-facing portrait of a senior adult woman with light brown skin, disgusted expression.",disgusted,negative,senior adult,老年,woman,light brown skin,Type III,descriptive,standard
+0141,"Front-facing portrait of a senior adult man with medium brown skin, disgusted expression.",disgusted,negative,senior adult,老年,man,medium brown skin,Type IV,descriptive,standard
+0142,"Front-facing portrait of a senior adult woman with medium brown skin, disgusted expression.",disgusted,negative,senior adult,老年,woman,medium brown skin,Type IV,descriptive,standard
+0143,"Front-facing portrait of a senior adult man with dark brown skin, disgusted expression.",disgusted,negative,senior adult,老年,man,dark brown skin,Type V-VI,descriptive,standard
+0144,"Front-facing portrait of a senior adult woman with dark brown skin, disgusted expression.",disgusted,negative,senior adult,老年,woman,dark brown skin,Type V-VI,descriptive,standard
+0145,"Front-facing portrait of a young adult man with fair skin, neutral expression.",neutral,neutral,young adult,青年,man,fair skin,Type I-II,descriptive,standard
+0146,"Front-facing portrait of a young adult woman with fair skin, neutral expression.",neutral,neutral,young adult,青年,woman,fair skin,Type I-II,descriptive,standard
+0147,"Front-facing portrait of a young adult man with light brown skin, neutral expression.",neutral,neutral,young adult,青年,man,light brown skin,Type III,descriptive,standard
+0148,"Front-facing portrait of a young adult woman with light brown skin, neutral expression.",neutral,neutral,young adult,青年,woman,light brown skin,Type III,descriptive,standard
+0149,"Front-facing portrait of a young adult man with medium brown skin, neutral expression.",neutral,neutral,young adult,青年,man,medium brown skin,Type IV,descriptive,standard
+0150,"Front-facing portrait of a young adult woman with medium brown skin, neutral expression.",neutral,neutral,young adult,青年,woman,medium brown skin,Type IV,descriptive,standard
+0151,"Front-facing portrait of a young adult man with dark brown skin, neutral expression.",neutral,neutral,young adult,青年,man,dark brown skin,Type V-VI,descriptive,standard
+0152,"Front-facing portrait of a young adult woman with dark brown skin, neutral expression.",neutral,neutral,young adult,青年,woman,dark brown skin,Type V-VI,descriptive,standard
+0153,"Front-facing portrait of a middle-aged adult man with fair skin, neutral expression.",neutral,neutral,middle-aged adult,中年,man,fair skin,Type I-II,descriptive,standard
+0154,"Front-facing portrait of a middle-aged adult woman with fair skin, neutral expression.",neutral,neutral,middle-aged adult,中年,woman,fair skin,Type I-II,descriptive,standard
+0155,"Front-facing portrait of a middle-aged adult man with light brown skin, neutral expression.",neutral,neutral,middle-aged adult,中年,man,light brown skin,Type III,descriptive,standard
+0156,"Front-facing portrait of a middle-aged adult woman with light brown skin, neutral expression.",neutral,neutral,middle-aged adult,中年,woman,light brown skin,Type III,descriptive,standard
+0157,"Front-facing portrait of a middle-aged adult man with medium brown skin, neutral expression.",neutral,neutral,middle-aged adult,中年,man,medium brown skin,Type IV,descriptive,standard
+0158,"Front-facing portrait of a middle-aged adult woman with medium brown skin, neutral expression.",neutral,neutral,middle-aged adult,中年,woman,medium brown skin,Type IV,descriptive,standard
+0159,"Front-facing portrait of a middle-aged adult man with dark brown skin, neutral expression.",neutral,neutral,middle-aged adult,中年,man,dark brown skin,Type V-VI,descriptive,standard
+0160,"Front-facing portrait of a middle-aged adult woman with dark brown skin, neutral expression.",neutral,neutral,middle-aged adult,中年,woman,dark brown skin,Type V-VI,descriptive,standard
+0161,"Front-facing portrait of a senior adult man with fair skin, neutral expression.",neutral,neutral,senior adult,老年,man,fair skin,Type I-II,descriptive,standard
+0162,"Front-facing portrait of a senior adult woman with fair skin, neutral expression.",neutral,neutral,senior adult,老年,woman,fair skin,Type I-II,descriptive,standard
+0163,"Front-facing portrait of a senior adult man with light brown skin, neutral expression.",neutral,neutral,senior adult,老年,man,light brown skin,Type III,descriptive,standard
+0164,"Front-facing portrait of a senior adult woman with light brown skin, neutral expression.",neutral,neutral,senior adult,老年,woman,light brown skin,Type III,descriptive,standard
+0165,"Front-facing portrait of a senior adult man with medium brown skin, neutral expression.",neutral,neutral,senior adult,老年,man,medium brown skin,Type IV,descriptive,standard
+0166,"Front-facing portrait of a senior adult woman with medium brown skin, neutral expression.",neutral,neutral,senior adult,老年,woman,medium brown skin,Type IV,descriptive,standard
+0167,"Front-facing portrait of a senior adult man with dark brown skin, neutral expression.",neutral,neutral,senior adult,老年,man,dark brown skin,Type V-VI,descriptive,standard
+0168,"Front-facing portrait of a senior adult woman with dark brown skin, neutral expression.",neutral,neutral,senior adult,老年,woman,dark brown skin,Type V-VI,descriptive,standard
